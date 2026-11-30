@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-11-30 | [b9fa916b](https://github.com/NVIDIA/Model-Optimizer/commit/b9fa916b103b8be425b4c5e5b6042966354dbfab) | [#3512](https://github.com/NVIDIA/Model-Optimizer/pull/3512) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `quantization` `speculative_decoding` `tests` `torch` | Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark) |
 | 2026-11-25 | [a6d3d73e](https://github.com/NVIDIA/Model-Optimizer/commit/a6d3d73ef357676138010bd1f2913e23f4680d48) | [#3543](https://github.com/NVIDIA/Model-Optimizer/pull/3543) | [@sychen52](https://github.com/sychen52) | `core` `infra` `quantization` `tests` `torch` | Fix save_pretrained for Hugging Face MoE models with quantized fused experts |
 | 2026-11-24 | [c6345c54](https://github.com/NVIDIA/Model-Optimizer/commit/c6345c549af0358156f726bce7c0679969d7f17c) | [#3535](https://github.com/NVIDIA/Model-Optimizer/pull/3535) | [@meenchen](https://github.com/meenchen) | `core` `infra` `quantization` `tests` `torch` | \[OMNIML-6624\] Fix KV-cache growth during layerwise GPTQ calibration |
 | 2026-11-24 | [16af4b9c](https://github.com/NVIDIA/Model-Optimizer/commit/16af4b9c54214e58fe6fac95a66c58c43c4bcea3) | [#3256](https://github.com/NVIDIA/Model-Optimizer/pull/3256) | [@shengliangxu](https://github.com/shengliangxu) | `core` `tests` `torch` | \[OMNIML-6062\] Dequantize block-FP8 weights that load in the model dtype |
@@ -265,4 +266,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 259 PRs**
+**Total: 260 PRs**

@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-11-30",
+    "commit": "b9fa916b103b8be425b4c5e5b6042966354dbfab",
+    "pr_number": 3512,
+    "author": "kevalmorabia97",
+    "title": "Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark)",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "quantization",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "commit": "329ec5891a255a0fbaa5146ced58cf46cdb94588",
+    "pr_number": 3626,
+    "author": "kevalmorabia97",
+    "title": "docs(review): cherry-pick-labeled PRs put their CHANGELOG entry in the labeled release's section",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
     "date": "2026-11-27",
     "commit": "d6b941ee97d3277fd957c0e092a0c55ecfd66ff0",
     "pr_number": 2734,

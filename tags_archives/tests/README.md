@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-11-30 | [b9fa916b](https://github.com/NVIDIA/Model-Optimizer/commit/b9fa916b103b8be425b4c5e5b6042966354dbfab) | [#3512](https://github.com/NVIDIA/Model-Optimizer/pull/3512) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `quantization` `speculative_decoding` `tests` `torch` | Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark) |
 | 2026-11-27 | [d6b941ee](https://github.com/NVIDIA/Model-Optimizer/commit/d6b941ee97d3277fd957c0e092a0c55ecfd66ff0) | [#2734](https://github.com/NVIDIA/Model-Optimizer/pull/2734) | [@v0ropaev](https://github.com/v0ropaev) | `infra` `onnx` `tests` | Improve the TensorRT custom-layer introspection diagnostic |
 | 2026-11-26 | [c7cc6080](https://github.com/NVIDIA/Model-Optimizer/commit/c7cc60801bbbb62f3a7f00b5be8ce6b6596b2d95) | [#2760](https://github.com/NVIDIA/Model-Optimizer/pull/2760) | [@v0ropaev](https://github.com/v0ropaev) | `onnx` `tests` | Do not leave 'trt' in the autocast providers default after one conversion |
 | 2026-11-26 | [6838419c](https://github.com/NVIDIA/Model-Optimizer/commit/6838419c83471fad1a51ffe28f57df45d0af27d1) | [#2867](https://github.com/NVIDIA/Model-Optimizer/pull/2867) | [@SID-6921](https://github.com/SID-6921) | `infra` `onnx` `quantization` `tests` | Fix ONNX AWQ-Lite get_weight_scale mixing rows from different blocks |
@@ -730,4 +731,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 724 PRs**
+**Total: 725 PRs**

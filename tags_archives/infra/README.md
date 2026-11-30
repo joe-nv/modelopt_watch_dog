@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-11-30 | [b9fa916b](https://github.com/NVIDIA/Model-Optimizer/commit/b9fa916b103b8be425b4c5e5b6042966354dbfab) | [#3512](https://github.com/NVIDIA/Model-Optimizer/pull/3512) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `quantization` `speculative_decoding` `tests` `torch` | Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark) |
+| 2026-11-30 | [329ec589](https://github.com/NVIDIA/Model-Optimizer/commit/329ec5891a255a0fbaa5146ced58cf46cdb94588) | [#3626](https://github.com/NVIDIA/Model-Optimizer/pull/3626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | docs(review): cherry-pick-labeled PRs put their CHANGELOG entry in the labeled release's section |
 | 2026-11-27 | [d6b941ee](https://github.com/NVIDIA/Model-Optimizer/commit/d6b941ee97d3277fd957c0e092a0c55ecfd66ff0) | [#2734](https://github.com/NVIDIA/Model-Optimizer/pull/2734) | [@v0ropaev](https://github.com/v0ropaev) | `infra` `onnx` `tests` | Improve the TensorRT custom-layer introspection diagnostic |
 | 2026-11-26 | [6838419c](https://github.com/NVIDIA/Model-Optimizer/commit/6838419c83471fad1a51ffe28f57df45d0af27d1) | [#2867](https://github.com/NVIDIA/Model-Optimizer/pull/2867) | [@SID-6921](https://github.com/SID-6921) | `infra` `onnx` `quantization` `tests` | Fix ONNX AWQ-Lite get_weight_scale mixing rows from different blocks |
 | 2026-11-25 | [a6d3d73e](https://github.com/NVIDIA/Model-Optimizer/commit/a6d3d73ef357676138010bd1f2913e23f4680d48) | [#3543](https://github.com/NVIDIA/Model-Optimizer/pull/3543) | [@sychen52](https://github.com/sychen52) | `core` `infra` `quantization` `tests` `torch` | Fix save_pretrained for Hugging Face MoE models with quantized fused experts |
@@ -859,4 +861,4 @@
 | 2026-01-14 | [43b3cfa0](https://github.com/NVIDIA/Model-Optimizer/commit/43b3cfa0205b2da2f590ec26048473f9c9120168) | [#776](https://github.com/NVIDIA/Model-Optimizer/pull/776) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `example` `infra` `nas` `pruning` `tests` `torch` | Rename compress to puzzletron |
 
 ---
-**Total: 853 PRs**
+**Total: 855 PRs**
