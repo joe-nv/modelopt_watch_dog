@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-02",
+    "commit": "7ceba3d50a2b0e8847253b7410053391b9b4f537",
+    "pr_number": 3520,
+    "author": "juhi10071998",
+    "title": "[NVBug 7130697] Keep source config field names in remote-code HF exports",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "commit": "4d6566483885fe75781adc3a2026a6d4d5136c2a",
+    "pr_number": 3666,
+    "author": "sychen52",
+    "title": "[Cherry-pick] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377",
+    "tags": [
+      "core",
+      "example",
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "commit": "b9fa916b103b8be425b4c5e5b6042966354dbfab",
     "pr_number": 3512,

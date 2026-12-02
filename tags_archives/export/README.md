@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-02 | [7ceba3d5](https://github.com/NVIDIA/Model-Optimizer/commit/7ceba3d50a2b0e8847253b7410053391b9b4f537) | [#3520](https://github.com/NVIDIA/Model-Optimizer/pull/3520) | [@juhi10071998](https://github.com/juhi10071998) | `core` `export` `infra` `tests` `torch` | \[NVBug 7130697\] Keep source config field names in remote-code HF exports |
+| 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 | 2026-11-30 | [b9fa916b](https://github.com/NVIDIA/Model-Optimizer/commit/b9fa916b103b8be425b4c5e5b6042966354dbfab) | [#3512](https://github.com/NVIDIA/Model-Optimizer/pull/3512) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `quantization` `speculative_decoding` `tests` `torch` | Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark) |
 | 2026-11-24 | [8a79310a](https://github.com/NVIDIA/Model-Optimizer/commit/8a79310a9630bfd245c7ea032f786948e4a51f6b) | [#3558](https://github.com/NVIDIA/Model-Optimizer/pull/3558) | [@Fridah-nv](https://github.com/Fridah-nv) | `export` `tests` `torch` | Keep the source checkpoint's layer_types in the exported config |
 | 2026-11-20 | [37da7348](https://github.com/NVIDIA/Model-Optimizer/commit/37da734816b7704e9dea5b81938f9ce21dd62bf6) | [#3494](https://github.com/NVIDIA/Model-Optimizer/pull/3494) | [@mxinO](https://github.com/mxinO) | `export` `infra` `tests` `torch` | Fix quantized export state capture for FSDP2 weights |
@@ -249,4 +251,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 243 PRs**
+**Total: 245 PRs**
