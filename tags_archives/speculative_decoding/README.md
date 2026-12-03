@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-03 | [4a9180b9](https://github.com/NVIDIA/Model-Optimizer/commit/4a9180b98908d2bec45170e73cbf69c234a7c3d5) | [#3597](https://github.com/NVIDIA/Model-Optimizer/pull/3597) | [@tanish-malekar](https://github.com/tanish-malekar) | `example` `infra` `speculative_decoding` `tests` `torch` | feat(speculative): context parallelism for offline DFlash training |
 | 2026-11-30 | [b9fa916b](https://github.com/NVIDIA/Model-Optimizer/commit/b9fa916b103b8be425b4c5e5b6042966354dbfab) | [#3512](https://github.com/NVIDIA/Model-Optimizer/pull/3512) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `quantization` `speculative_decoding` `tests` `torch` | Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark) |
 | 2026-11-25 | [27a50447](https://github.com/NVIDIA/Model-Optimizer/commit/27a504479bc0a615fadade6e8a9759041d778f0b) | [#2989](https://github.com/NVIDIA/Model-Optimizer/pull/2989) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[1/2\] refactor(speculative): hand the DFlash-family loss one context per training step |
 | 2026-11-20 | [e9e80a4e](https://github.com/NVIDIA/Model-Optimizer/commit/e9e80a4ef5d33dee6edd814e79ca140dbe333fdd) | [#3277](https://github.com/NVIDIA/Model-Optimizer/pull/3277) | [@talorabr](https://github.com/talorabr) | `core` `example` `infra` `speculative_decoding` `tests` `torch` | MTP Boosting foundation |
@@ -134,4 +135,4 @@
 | 2026-01-13 | [90fa48ce](https://github.com/NVIDIA/Model-Optimizer/commit/90fa48ce143c280b5429020033d239665039a6b4) | [#774](https://github.com/NVIDIA/Model-Optimizer/pull/774) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `speculative_decoding` `torch` | remove duplicated RMSNorm and use LlamaRMSNorm from transformers |
 
 ---
-**Total: 128 PRs**
+**Total: 129 PRs**

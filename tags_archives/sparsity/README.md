@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-03 | [d5722cd6](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | [#3663](https://github.com/NVIDIA/Model-Optimizer/pull/3663) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `sparsity` `tests` `torch` | Fix grouped per-channel amax and sparse SwiGLU masks at another TP size |
+| 2026-12-03 | [36601d09](https://github.com/NVIDIA/Model-Optimizer/commit/36601d09cae0e6ee8deb46803d5ed6ef72ac74ed) | [#3687](https://github.com/NVIDIA/Model-Optimizer/pull/3687) | [@sohailshk](https://github.com/sohailshk) | `sparsity` `tests` `torch` | Report the unsupported sparsity pattern instead of raising AttributeError |
 | 2026-10-29 | [4bf3d000](https://github.com/NVIDIA/Model-Optimizer/commit/4bf3d0005e26e7cf796d03f9e4fbd19abc73ce08) | [#3092](https://github.com/NVIDIA/Model-Optimizer/pull/3092) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `diffusers` `example` `export` `infra` `quantization` `sparsity` `speculative_decoding` `tests` `torch` | Bump diffusers to \>=0.37 and other \[hf\] floors; drop older-version code paths |
 | 2026-10-29 | [41d315cf](https://github.com/NVIDIA/Model-Optimizer/commit/41d315cfe3cf491673bbc5a3b0d74e206ed1dd4a) | [#3108](https://github.com/NVIDIA/Model-Optimizer/pull/3108) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `infra` `quantization` `sparsity` `speculative_decoding` `tests` `torch` | Bump dev dependencies and pre-commit hooks |
 | 2026-10-28 | [2297adca](https://github.com/NVIDIA/Model-Optimizer/commit/2297adca065dea36d70de4224803304c6d353b16) | [#3072](https://github.com/NVIDIA/Model-Optimizer/pull/3072) | [@rohansjoshi](https://github.com/rohansjoshi) | `core` `deploy` `diffusers` `distillation` `docs` `example` `export` `infra` `nas` `onnx` `pruning` `quantization` `sparsity` `speculative_decoding` `tests` `torch` `vllm` `windows` | \[Cherry-pick\] PRs #2817 #2671 #2892 #2876 #2910 #2911 #2919 #2904 #2937 #2928 #2885 #2908 #2929 #2950 #2972 #2877 #2951 #2816 #3005 #3012 #2971 #3015 #3006 #3026 #2988 #3028 #1860 #3030 #2612 #3033 #2653 #2599 #2655 #2618 #2868 #3032 #3027 #2869 #2984 #2975 #2345 #3020 #2997 |
@@ -62,4 +64,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 56 PRs**
+**Total: 58 PRs**

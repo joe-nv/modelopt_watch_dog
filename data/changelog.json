@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-03",
+    "commit": "fd7e9a96d63ce1005eb4f73f67348147e1eb60e1",
+    "pr_number": 3664,
+    "author": "cjluo-nv",
+    "title": "[OMNIML-6340] Give each GSQ-refined row GPTQ's gain of one",
+    "tags": [
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "commit": "d5722cd651ae259eba5eb3822cb842b3cf4364ac",
+    "pr_number": 3663,
+    "author": "kevalmorabia97",
+    "title": "Fix grouped per-channel amax and sparse SwiGLU masks at another TP size",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "sparsity",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "commit": "7024de11ad6ef52b278438a04537accec9b63894",
+    "pr_number": 3678,
+    "author": "Separius",
+    "title": "[3/7] Prevent unsafe offloaded export dispatch",
+    "tags": [
+      "core",
+      "export",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "commit": "722c0f4ff60de2ad668cd2d93d9d3a1034d5e0a7",
+    "pr_number": 3677,
+    "author": "kevalmorabia97",
+    "title": "Export a VLM's language-model-only checkpoint through Megatron-Bridge",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "commit": "36601d09cae0e6ee8deb46803d5ed6ef72ac74ed",
+    "pr_number": 3687,
+    "author": "sohailshk",
+    "title": "Report the unsupported sparsity pattern instead of raising AttributeError",
+    "tags": [
+      "sparsity",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "commit": "56e8d564db99ef02b7a8caf672c13e026a59ee4b",
+    "pr_number": 3662,
+    "author": "kevalmorabia97",
+    "title": "Deprecate export_mcore_gpt_to_hf in favor of Megatron-Bridge",
+    "tags": [
+      "core",
+      "example",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "commit": "4a9180b98908d2bec45170e73cbf69c234a7c3d5",
+    "pr_number": 3597,
+    "author": "tanish-malekar",
+    "title": "feat(speculative): context parallelism for offline DFlash training",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "commit": "7ceba3d50a2b0e8847253b7410053391b9b4f537",
     "pr_number": 3520,
@@ -11,6 +107,83 @@
       "infra",
       "tests",
       "torch"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "189a0b9ef0bf72d0404c01bebbf33a8e762a9e06",
+    "pr_number": 3519,
+    "author": "juhi10071998",
+    "title": "[NVBug 7128507] Plan an MTP checkpoint whole when the distribution is left to decide",
+    "tags": [
+      "core",
+      "docs",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "15a578904c64b9885937c58b2463b9a508521806",
+    "pr_number": 3681,
+    "author": "kevalmorabia97",
+    "title": "Refuse AWQ / SmoothQuant pre_quant_scale in Megatron export, incl. weight-only INT4 AWQ",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "72da1d2b827d46447bf348bf620b586e3cc9993d",
+    "pr_number": 3630,
+    "author": "meenchen",
+    "title": "[1/4] AutoQuantize: count up_proj of non-gated fused experts in the cost",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "d646b19fa7cbdba32fc78b1885a25002375d1711",
+    "pr_number": 3270,
+    "author": "danielkorzekwa",
+    "title": "Evaluating Models Efficiently During Optimization Experiments",
+    "tags": [
+      "docs",
+      "eval",
+      "example",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "8552088a4d7e72b66c6040a5c3deff35c940d4a2",
+    "pr_number": 3617,
+    "author": "shengliangxu",
+    "title": "[OMNIML-6461] [4/7] Bind a distributed AutoQuantize search's checkpoints to their run",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "commit": "11e29689950e73027bfce1123b956cf0bfbda722",
+    "pr_number": 3685,
+    "author": "kaix-nv",
+    "title": "Stop recompiling Triton attention for every skip-softmax threshold",
+    "tags": [
+      "infra",
+      "tests"
     ]
   },
   {

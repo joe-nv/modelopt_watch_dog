@@ -4,6 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-03 | [fd7e9a96](https://github.com/NVIDIA/Model-Optimizer/commit/fd7e9a96d63ce1005eb4f73f67348147e1eb60e1) | [#3664](https://github.com/NVIDIA/Model-Optimizer/pull/3664) | [@cjluo-nv](https://github.com/cjluo-nv) | `quantization` `tests` `torch` | \[OMNIML-6340\] Give each GSQ-refined row GPTQ's gain of one |
+| 2026-12-03 | [d5722cd6](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | [#3663](https://github.com/NVIDIA/Model-Optimizer/pull/3663) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `sparsity` `tests` `torch` | Fix grouped per-channel amax and sparse SwiGLU masks at another TP size |
+| 2026-12-03 | [7024de11](https://github.com/NVIDIA/Model-Optimizer/commit/7024de11ad6ef52b278438a04537accec9b63894) | [#3678](https://github.com/NVIDIA/Model-Optimizer/pull/3678) | [@Separius](https://github.com/Separius) | `core` `export` `quantization` `tests` `torch` | \[3/7\] Prevent unsafe offloaded export dispatch |
+| 2026-12-02 | [72da1d2b](https://github.com/NVIDIA/Model-Optimizer/commit/72da1d2b827d46447bf348bf620b586e3cc9993d) | [#3630](https://github.com/NVIDIA/Model-Optimizer/pull/3630) | [@meenchen](https://github.com/meenchen) | `infra` `quantization` `tests` `torch` | \[1/4\] AutoQuantize: count up_proj of non-gated fused experts in the cost |
+| 2026-12-02 | [8552088a](https://github.com/NVIDIA/Model-Optimizer/commit/8552088a4d7e72b66c6040a5c3deff35c940d4a2) | [#3617](https://github.com/NVIDIA/Model-Optimizer/pull/3617) | [@shengliangxu](https://github.com/shengliangxu) | `infra` `quantization` `tests` `torch` | \[OMNIML-6461\] \[4/7\] Bind a distributed AutoQuantize search's checkpoints to their run |
 | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 | 2026-11-30 | [b9fa916b](https://github.com/NVIDIA/Model-Optimizer/commit/b9fa916b103b8be425b4c5e5b6042966354dbfab) | [#3512](https://github.com/NVIDIA/Model-Optimizer/pull/3512) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `quantization` `speculative_decoding` `tests` `torch` | Support transformers 5.19-5.23 in the hf extra, with expert-parallel post-expert norms (Muse Spark) |
 | 2026-11-26 | [6838419c](https://github.com/NVIDIA/Model-Optimizer/commit/6838419c83471fad1a51ffe28f57df45d0af27d1) | [#2867](https://github.com/NVIDIA/Model-Optimizer/pull/2867) | [@SID-6921](https://github.com/SID-6921) | `infra` `onnx` `quantization` `tests` | Fix ONNX AWQ-Lite get_weight_scale mixing rows from different blocks |
@@ -439,4 +444,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 433 PRs**
+**Total: 438 PRs**
