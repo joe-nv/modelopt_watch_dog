@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-04 | [d666be6a](https://github.com/NVIDIA/Model-Optimizer/commit/d666be6a2c8f35715a0ce534b92bd3b32d09479c) | [#3456](https://github.com/NVIDIA/Model-Optimizer/pull/3456) | [@Separius](https://github.com/Separius) | `core` `distillation` `infra` `quantization` `tests` `torch` | \[4/19\] \[OMNIML-5967\] Add streaming IQ Bypass with Lion defaults |
 | 2026-12-03 | [fd7e9a96](https://github.com/NVIDIA/Model-Optimizer/commit/fd7e9a96d63ce1005eb4f73f67348147e1eb60e1) | [#3664](https://github.com/NVIDIA/Model-Optimizer/pull/3664) | [@cjluo-nv](https://github.com/cjluo-nv) | `quantization` `tests` `torch` | \[OMNIML-6340\] Give each GSQ-refined row GPTQ's gain of one |
 | 2026-12-03 | [d5722cd6](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | [#3663](https://github.com/NVIDIA/Model-Optimizer/pull/3663) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `sparsity` `tests` `torch` | Fix grouped per-channel amax and sparse SwiGLU masks at another TP size |
 | 2026-12-03 | [7024de11](https://github.com/NVIDIA/Model-Optimizer/commit/7024de11ad6ef52b278438a04537accec9b63894) | [#3678](https://github.com/NVIDIA/Model-Optimizer/pull/3678) | [@Separius](https://github.com/Separius) | `core` `export` `quantization` `tests` `torch` | \[3/7\] Prevent unsafe offloaded export dispatch |
@@ -745,4 +746,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 739 PRs**
+**Total: 740 PRs**

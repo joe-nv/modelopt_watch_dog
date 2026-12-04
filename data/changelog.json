@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-04",
+    "commit": "d666be6a2c8f35715a0ce534b92bd3b32d09479c",
+    "pr_number": 3456,
+    "author": "Separius",
+    "title": "[4/19] [OMNIML-5967] Add streaming IQ Bypass with Lion defaults",
+    "tags": [
+      "core",
+      "distillation",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "commit": "fd7e9a96d63ce1005eb4f73f67348147e1eb60e1",
     "pr_number": 3664,

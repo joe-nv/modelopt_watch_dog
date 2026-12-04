@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-04 | [d666be6a](https://github.com/NVIDIA/Model-Optimizer/commit/d666be6a2c8f35715a0ce534b92bd3b32d09479c) | [#3456](https://github.com/NVIDIA/Model-Optimizer/pull/3456) | [@Separius](https://github.com/Separius) | `core` `distillation` `infra` `quantization` `tests` `torch` | \[4/19\] \[OMNIML-5967\] Add streaming IQ Bypass with Lion defaults |
 | 2026-12-03 | [d5722cd6](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | [#3663](https://github.com/NVIDIA/Model-Optimizer/pull/3663) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `sparsity` `tests` `torch` | Fix grouped per-channel amax and sparse SwiGLU masks at another TP size |
 | 2026-12-03 | [7024de11](https://github.com/NVIDIA/Model-Optimizer/commit/7024de11ad6ef52b278438a04537accec9b63894) | [#3678](https://github.com/NVIDIA/Model-Optimizer/pull/3678) | [@Separius](https://github.com/Separius) | `core` `export` `quantization` `tests` `torch` | \[3/7\] Prevent unsafe offloaded export dispatch |
 | 2026-12-03 | [722c0f4f](https://github.com/NVIDIA/Model-Optimizer/commit/722c0f4ff60de2ad668cd2d93d9d3a1034d5e0a7) | [#3677](https://github.com/NVIDIA/Model-Optimizer/pull/3677) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `infra` `tests` `torch` | Export a VLM's language-model-only checkpoint through Megatron-Bridge |
@@ -274,4 +275,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 268 PRs**
+**Total: 269 PRs**
