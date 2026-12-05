@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-05",
+    "commit": "58f6a438e295ddc50beb0a3f034633a1474537e8",
+    "pr_number": 3659,
+    "author": "shengliangxu",
+    "title": "[OMNIML-6666] [4/4] Document the move of hf_ptq's helpers into the library",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "commit": "d63def425b15f7f2a158617acf74a6b030bbc066",
+    "pr_number": 3734,
+    "author": "hychiang-git",
+    "title": "[1/4] Apply checked Megatron checkpoint layouts",
+    "tags": [
+      "core",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "commit": "aa2644aa61072a1e6369acc64b8f952806dea168",
+    "pr_number": 3728,
+    "author": "sychen52",
+    "title": "[Cherry-pick] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145",
+    "tags": [
+      "core",
+      "docs",
+      "export",
+      "infra",
+      "onnx",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "commit": "d666be6a2c8f35715a0ce534b92bd3b32d09479c",
     "pr_number": 3456,
@@ -12,6 +51,166 @@
       "quantization",
       "tests",
       "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "7f1f1e099d81716a69d8841aec9fdd678eff981c",
+    "pr_number": 3552,
+    "author": "joe-nv",
+    "title": "[7125727] fix(onnx): reject conflicting AutoTune resumes",
+    "tags": [
+      "infra",
+      "onnx",
+      "quantization",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "cbda4580606241031c3a116dc906c7165a0d01b6",
+    "pr_number": 3720,
+    "author": "kevalmorabia97",
+    "title": "Make the grouped experts' restore recalibration NaN-safe",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "11224e371a5c5e824f60467a29147f14cf9639ae",
+    "pr_number": 3674,
+    "author": "yingguo-trt",
+    "title": "Move deployment tests to per-checkpoint YAML with shared backend templates",
+    "tags": [
+      "docs",
+      "infra",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "430e0bfeb410a6beac729268c238272b28d98901",
+    "pr_number": 3631,
+    "author": "meenchen",
+    "title": "[2/4] Quantization: price static NVFP4 at 4.5 effective bits in AutoQuantize",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "012480e1471650c9e97c9fa20becadf20f117211",
+    "pr_number": 3531,
+    "author": "Bndrwe",
+    "title": "Fix INT4 AWQ DequantizeLinear axis for Gemm with transB=1",
+    "tags": [
+      "infra",
+      "onnx",
+      "quantization",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "b018e68b33b1989b446c23942b7464363f064822",
+    "pr_number": 3719,
+    "author": "kevalmorabia97",
+    "title": "Export GGML / IQ formats through Megatron-Bridge",
+    "tags": [
+      "core",
+      "example",
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "f23dfdf4a6ac43a368ba25c0b539f631a6bbfeee",
+    "pr_number": 3410,
+    "author": "arata-miyamoto",
+    "title": "[6323490] Give autotune benchmark candidates realistic activation scales",
+    "tags": [
+      "docs",
+      "infra",
+      "onnx",
+      "quantization",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "09137c28a9ed9bb84d7b73b021a5563f67419993",
+    "pr_number": 3658,
+    "author": "shengliangxu",
+    "title": "[OMNIML-6666] [3/4] Move hf_ptq's layerwise-config helpers and MXFP4 cast into modelopt.torch.quantization",
+    "tags": [
+      "example",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "1127ee69232f8119609c0a825d2873028c761289",
+    "pr_number": 3704,
+    "author": "ajrasane",
+    "title": "[OMNIML-6340] Restore forwards and free GPTQ Hessians when calibration or an update fails",
+    "tags": [
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "91fb8a9a272b488e265cdd089fb421bb48d67233",
+    "pr_number": 3145,
+    "author": "ajrasane",
+    "title": "[1/4] [6466805] Support canonical Dynamo weight packing and finalization",
+    "tags": [
+      "export",
+      "infra",
+      "onnx",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "9c49ed1c6f69762734df993dbc9fd9016a3e3877",
+    "pr_number": 3689,
+    "author": "kevalmorabia97",
+    "title": "Export INT8 weight-only checkpoints through Megatron-Bridge",
+    "tags": [
+      "core",
+      "example",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "commit": "6af89b6a61cd961ba5976bad2f18b95f240359e1",
+    "pr_number": 3721,
+    "author": "danielkorzekwa",
+    "title": "Follow up on evaluation guide review feedback",
+    "tags": [
+      "docs",
+      "infra"
     ]
   },
   {

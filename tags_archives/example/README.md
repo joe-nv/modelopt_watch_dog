@@ -4,6 +4,9 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-04 | [b018e68b](https://github.com/NVIDIA/Model-Optimizer/commit/b018e68b33b1989b446c23942b7464363f064822) | [#3719](https://github.com/NVIDIA/Model-Optimizer/pull/3719) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `quantization` `tests` `torch` | Export GGML / IQ formats through Megatron-Bridge |
+| 2026-12-04 | [09137c28](https://github.com/NVIDIA/Model-Optimizer/commit/09137c28a9ed9bb84d7b73b021a5563f67419993) | [#3658](https://github.com/NVIDIA/Model-Optimizer/pull/3658) | [@shengliangxu](https://github.com/shengliangxu) | `example` `infra` `quantization` `tests` `torch` | \[OMNIML-6666\] \[3/4\] Move hf_ptq's layerwise-config helpers and MXFP4 cast into modelopt.torch.quantization |
+| 2026-12-04 | [9c49ed1c](https://github.com/NVIDIA/Model-Optimizer/commit/9c49ed1c6f69762734df993dbc9fd9016a3e3877) | [#3689](https://github.com/NVIDIA/Model-Optimizer/pull/3689) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Export INT8 weight-only checkpoints through Megatron-Bridge |
 | 2026-12-03 | [722c0f4f](https://github.com/NVIDIA/Model-Optimizer/commit/722c0f4ff60de2ad668cd2d93d9d3a1034d5e0a7) | [#3677](https://github.com/NVIDIA/Model-Optimizer/pull/3677) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `infra` `tests` `torch` | Export a VLM's language-model-only checkpoint through Megatron-Bridge |
 | 2026-12-03 | [56e8d564](https://github.com/NVIDIA/Model-Optimizer/commit/56e8d564db99ef02b7a8caf672c13e026a59ee4b) | [#3662](https://github.com/NVIDIA/Model-Optimizer/pull/3662) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Deprecate export_mcore_gpt_to_hf in favor of Megatron-Bridge |
 | 2026-12-03 | [4a9180b9](https://github.com/NVIDIA/Model-Optimizer/commit/4a9180b98908d2bec45170e73cbf69c234a7c3d5) | [#3597](https://github.com/NVIDIA/Model-Optimizer/pull/3597) | [@tanish-malekar](https://github.com/tanish-malekar) | `example` `infra` `speculative_decoding` `tests` `torch` | feat(speculative): context parallelism for offline DFlash training |
@@ -401,4 +404,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 395 PRs**
+**Total: 398 PRs**

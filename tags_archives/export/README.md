@@ -4,6 +4,10 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
+| 2026-12-04 | [b018e68b](https://github.com/NVIDIA/Model-Optimizer/commit/b018e68b33b1989b446c23942b7464363f064822) | [#3719](https://github.com/NVIDIA/Model-Optimizer/pull/3719) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `quantization` `tests` `torch` | Export GGML / IQ formats through Megatron-Bridge |
+| 2026-12-04 | [91fb8a9a](https://github.com/NVIDIA/Model-Optimizer/commit/91fb8a9a272b488e265cdd089fb421bb48d67233) | [#3145](https://github.com/NVIDIA/Model-Optimizer/pull/3145) | [@ajrasane](https://github.com/ajrasane) | `export` `infra` `onnx` `tests` | \[1/4\] \[6466805\] Support canonical Dynamo weight packing and finalization |
+| 2026-12-04 | [9c49ed1c](https://github.com/NVIDIA/Model-Optimizer/commit/9c49ed1c6f69762734df993dbc9fd9016a3e3877) | [#3689](https://github.com/NVIDIA/Model-Optimizer/pull/3689) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Export INT8 weight-only checkpoints through Megatron-Bridge |
 | 2026-12-03 | [7024de11](https://github.com/NVIDIA/Model-Optimizer/commit/7024de11ad6ef52b278438a04537accec9b63894) | [#3678](https://github.com/NVIDIA/Model-Optimizer/pull/3678) | [@Separius](https://github.com/Separius) | `core` `export` `quantization` `tests` `torch` | \[3/7\] Prevent unsafe offloaded export dispatch |
 | 2026-12-03 | [56e8d564](https://github.com/NVIDIA/Model-Optimizer/commit/56e8d564db99ef02b7a8caf672c13e026a59ee4b) | [#3662](https://github.com/NVIDIA/Model-Optimizer/pull/3662) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Deprecate export_mcore_gpt_to_hf in favor of Megatron-Bridge |
 | 2026-12-02 | [7ceba3d5](https://github.com/NVIDIA/Model-Optimizer/commit/7ceba3d50a2b0e8847253b7410053391b9b4f537) | [#3520](https://github.com/NVIDIA/Model-Optimizer/pull/3520) | [@juhi10071998](https://github.com/juhi10071998) | `core` `export` `infra` `tests` `torch` | \[NVBug 7130697\] Keep source config field names in remote-code HF exports |
@@ -254,4 +258,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 248 PRs**
+**Total: 252 PRs**

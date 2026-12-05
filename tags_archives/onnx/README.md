@@ -4,6 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
+| 2026-12-04 | [7f1f1e09](https://github.com/NVIDIA/Model-Optimizer/commit/7f1f1e099d81716a69d8841aec9fdd678eff981c) | [#3552](https://github.com/NVIDIA/Model-Optimizer/pull/3552) | [@joe-nv](https://github.com/joe-nv) | `infra` `onnx` `quantization` `tests` | \[7125727\] fix(onnx): reject conflicting AutoTune resumes |
+| 2026-12-04 | [012480e1](https://github.com/NVIDIA/Model-Optimizer/commit/012480e1471650c9e97c9fa20becadf20f117211) | [#3531](https://github.com/NVIDIA/Model-Optimizer/pull/3531) | [@Bndrwe](https://github.com/Bndrwe) | `infra` `onnx` `quantization` `tests` | Fix INT4 AWQ DequantizeLinear axis for Gemm with transB=1 |
+| 2026-12-04 | [f23dfdf4](https://github.com/NVIDIA/Model-Optimizer/commit/f23dfdf4a6ac43a368ba25c0b539f631a6bbfeee) | [#3410](https://github.com/NVIDIA/Model-Optimizer/pull/3410) | [@arata-miyamoto](https://github.com/arata-miyamoto) | `docs` `infra` `onnx` `quantization` `tests` | \[6323490\] Give autotune benchmark candidates realistic activation scales |
+| 2026-12-04 | [91fb8a9a](https://github.com/NVIDIA/Model-Optimizer/commit/91fb8a9a272b488e265cdd089fb421bb48d67233) | [#3145](https://github.com/NVIDIA/Model-Optimizer/pull/3145) | [@ajrasane](https://github.com/ajrasane) | `export` `infra` `onnx` `tests` | \[1/4\] \[6466805\] Support canonical Dynamo weight packing and finalization |
 | 2026-11-27 | [d6b941ee](https://github.com/NVIDIA/Model-Optimizer/commit/d6b941ee97d3277fd957c0e092a0c55ecfd66ff0) | [#2734](https://github.com/NVIDIA/Model-Optimizer/pull/2734) | [@v0ropaev](https://github.com/v0ropaev) | `infra` `onnx` `tests` | Improve the TensorRT custom-layer introspection diagnostic |
 | 2026-11-26 | [c7cc6080](https://github.com/NVIDIA/Model-Optimizer/commit/c7cc60801bbbb62f3a7f00b5be8ce6b6596b2d95) | [#2760](https://github.com/NVIDIA/Model-Optimizer/pull/2760) | [@v0ropaev](https://github.com/v0ropaev) | `onnx` `tests` | Do not leave 'trt' in the autocast providers default after one conversion |
 | 2026-11-26 | [6838419c](https://github.com/NVIDIA/Model-Optimizer/commit/6838419c83471fad1a51ffe28f57df45d0af27d1) | [#2867](https://github.com/NVIDIA/Model-Optimizer/pull/2867) | [@SID-6921](https://github.com/SID-6921) | `infra` `onnx` `quantization` `tests` | Fix ONNX AWQ-Lite get_weight_scale mixing rows from different blocks |
@@ -153,4 +158,4 @@
 | 2026-01-13 | [b4c77c0d](https://github.com/NVIDIA/Model-Optimizer/commit/b4c77c0d9b79a2ffdae554720ab70aa8d428aab5) | [#777](https://github.com/NVIDIA/Model-Optimizer/pull/777) | [@ajrasane](https://github.com/ajrasane) | `onnx` `quantization` | \[NVBUG 5801937\] Disable dq_only by default |
 
 ---
-**Total: 147 PRs**
+**Total: 152 PRs**

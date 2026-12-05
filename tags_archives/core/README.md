@@ -4,7 +4,12 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-05 | [d63def42](https://github.com/NVIDIA/Model-Optimizer/commit/d63def425b15f7f2a158617acf74a6b030bbc066) | [#3734](https://github.com/NVIDIA/Model-Optimizer/pull/3734) | [@hychiang-git](https://github.com/hychiang-git) | `core` `tests` `torch` | \[1/4\] Apply checked Megatron checkpoint layouts |
+| 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
 | 2026-12-04 | [d666be6a](https://github.com/NVIDIA/Model-Optimizer/commit/d666be6a2c8f35715a0ce534b92bd3b32d09479c) | [#3456](https://github.com/NVIDIA/Model-Optimizer/pull/3456) | [@Separius](https://github.com/Separius) | `core` `distillation` `infra` `quantization` `tests` `torch` | \[4/19\] \[OMNIML-5967\] Add streaming IQ Bypass with Lion defaults |
+| 2026-12-04 | [cbda4580](https://github.com/NVIDIA/Model-Optimizer/commit/cbda4580606241031c3a116dc906c7165a0d01b6) | [#3720](https://github.com/NVIDIA/Model-Optimizer/pull/3720) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Make the grouped experts' restore recalibration NaN-safe |
+| 2026-12-04 | [b018e68b](https://github.com/NVIDIA/Model-Optimizer/commit/b018e68b33b1989b446c23942b7464363f064822) | [#3719](https://github.com/NVIDIA/Model-Optimizer/pull/3719) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `quantization` `tests` `torch` | Export GGML / IQ formats through Megatron-Bridge |
+| 2026-12-04 | [9c49ed1c](https://github.com/NVIDIA/Model-Optimizer/commit/9c49ed1c6f69762734df993dbc9fd9016a3e3877) | [#3689](https://github.com/NVIDIA/Model-Optimizer/pull/3689) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Export INT8 weight-only checkpoints through Megatron-Bridge |
 | 2026-12-03 | [d5722cd6](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | [#3663](https://github.com/NVIDIA/Model-Optimizer/pull/3663) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `sparsity` `tests` `torch` | Fix grouped per-channel amax and sparse SwiGLU masks at another TP size |
 | 2026-12-03 | [7024de11](https://github.com/NVIDIA/Model-Optimizer/commit/7024de11ad6ef52b278438a04537accec9b63894) | [#3678](https://github.com/NVIDIA/Model-Optimizer/pull/3678) | [@Separius](https://github.com/Separius) | `core` `export` `quantization` `tests` `torch` | \[3/7\] Prevent unsafe offloaded export dispatch |
 | 2026-12-03 | [722c0f4f](https://github.com/NVIDIA/Model-Optimizer/commit/722c0f4ff60de2ad668cd2d93d9d3a1034d5e0a7) | [#3677](https://github.com/NVIDIA/Model-Optimizer/pull/3677) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `infra` `tests` `torch` | Export a VLM's language-model-only checkpoint through Megatron-Bridge |
@@ -275,4 +280,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 269 PRs**
+**Total: 274 PRs**

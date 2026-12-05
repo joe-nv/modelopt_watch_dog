@@ -4,6 +4,10 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
+| 2026-12-04 | [11224e37](https://github.com/NVIDIA/Model-Optimizer/commit/11224e371a5c5e824f60467a29147f14cf9639ae) | [#3674](https://github.com/NVIDIA/Model-Optimizer/pull/3674) | [@yingguo-trt](https://github.com/yingguo-trt) | `docs` `infra` `tests` | Move deployment tests to per-checkpoint YAML with shared backend templates |
+| 2026-12-04 | [f23dfdf4](https://github.com/NVIDIA/Model-Optimizer/commit/f23dfdf4a6ac43a368ba25c0b539f631a6bbfeee) | [#3410](https://github.com/NVIDIA/Model-Optimizer/pull/3410) | [@arata-miyamoto](https://github.com/arata-miyamoto) | `docs` `infra` `onnx` `quantization` `tests` | \[6323490\] Give autotune benchmark candidates realistic activation scales |
+| 2026-12-04 | [6af89b6a](https://github.com/NVIDIA/Model-Optimizer/commit/6af89b6a61cd961ba5976bad2f18b95f240359e1) | [#3721](https://github.com/NVIDIA/Model-Optimizer/pull/3721) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `docs` `infra` | Follow up on evaluation guide review feedback |
 | 2026-12-02 | [189a0b9e](https://github.com/NVIDIA/Model-Optimizer/commit/189a0b9ef0bf72d0404c01bebbf33a8e762a9e06) | [#3519](https://github.com/NVIDIA/Model-Optimizer/pull/3519) | [@juhi10071998](https://github.com/juhi10071998) | `core` `docs` `tests` `torch` | \[NVBug 7128507\] Plan an MTP checkpoint whole when the distribution is left to decide |
 | 2026-12-02 | [d646b19f](https://github.com/NVIDIA/Model-Optimizer/commit/d646b19fa7cbdba32fc78b1885a25002375d1711) | [#3270](https://github.com/NVIDIA/Model-Optimizer/pull/3270) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `docs` `eval` `example` `torch` | Evaluating Models Efficiently During Optimization Experiments |
 | 2026-11-19 | [5fb4a01d](https://github.com/NVIDIA/Model-Optimizer/commit/5fb4a01d97300e5409ba846abd16904af07169b9) | [#3476](https://github.com/NVIDIA/Model-Optimizer/pull/3476) | [@sychen52](https://github.com/sychen52) | `docs` `example` `export` `infra` `onnx` `quantization` `tests` `windows` | \[Cherry-pick\] PRs #3405 #3126 #3414 #2603 #3293 #3384 #2420 #3470 #3471 #3371 #3365 |
@@ -100,4 +104,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 94 PRs**
+**Total: 98 PRs**
