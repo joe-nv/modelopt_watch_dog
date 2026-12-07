@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-07 | [ee23d96e](https://github.com/NVIDIA/Model-Optimizer/commit/ee23d96e825cbe286273df9db4e17fa8a749a0fc) | [#3715](https://github.com/NVIDIA/Model-Optimizer/pull/3715) | [@haoxiz-nvidia](https://github.com/haoxiz-nvidia) | `infra` `onnx` `tests` | \[NVBug 6714779\] Fix ONNX AutoCast on LLM exports with SimplifiedLayerNormalization and GQA |
+| 2026-12-07 | [1f2e3c62](https://github.com/NVIDIA/Model-Optimizer/commit/1f2e3c62257a28c694cbc71040c00fbc6c3ef51c) | [#3770](https://github.com/NVIDIA/Model-Optimizer/pull/3770) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Shard sequential experts' quantizer state with the expert TP group |
 | 2026-12-05 | [58f6a438](https://github.com/NVIDIA/Model-Optimizer/commit/58f6a438e295ddc50beb0a3f034633a1474537e8) | [#3659](https://github.com/NVIDIA/Model-Optimizer/pull/3659) | [@shengliangxu](https://github.com/shengliangxu) | `infra` | \[OMNIML-6666\] \[4/4\] Document the move of hf_ptq's helpers into the library |
 | 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
 | 2026-12-04 | [d666be6a](https://github.com/NVIDIA/Model-Optimizer/commit/d666be6a2c8f35715a0ce534b92bd3b32d09479c) | [#3456](https://github.com/NVIDIA/Model-Optimizer/pull/3456) | [@Separius](https://github.com/Separius) | `core` `distillation` `infra` `quantization` `tests` `torch` | \[4/19\] \[OMNIML-5967\] Add streaming IQ Bypass with Lion defaults |
@@ -885,4 +887,4 @@
 | 2026-01-14 | [43b3cfa0](https://github.com/NVIDIA/Model-Optimizer/commit/43b3cfa0205b2da2f590ec26048473f9c9120168) | [#776](https://github.com/NVIDIA/Model-Optimizer/pull/776) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `example` `infra` `nas` `pruning` `tests` `torch` | Rename compress to puzzletron |
 
 ---
-**Total: 879 PRs**
+**Total: 881 PRs**

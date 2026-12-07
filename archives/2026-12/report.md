@@ -8,6 +8,8 @@
 
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
+| 🟠 | **2026-12-07** | **[ee23d96e](https://github.com/NVIDIA/Model-Optimizer/commit/ee23d96e825cbe286273df9db4e17fa8a749a0fc)** | **[#3715](https://github.com/NVIDIA/Model-Optimizer/pull/3715)** | **[@haoxiz-nvidia](https://github.com/haoxiz-nvidia)** | `infra` `onnx` `tests` | **\[NVBug 6714779\] Fix ONNX AutoCast on LLM exports with SimplifiedLayerNormalization and GQA** |
+|  | 2026-12-07 | [1f2e3c62](https://github.com/NVIDIA/Model-Optimizer/commit/1f2e3c62257a28c694cbc71040c00fbc6c3ef51c) | [#3770](https://github.com/NVIDIA/Model-Optimizer/pull/3770) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Shard sequential experts' quantizer state with the expert TP group |
 |  | 2026-12-05 | [58f6a438](https://github.com/NVIDIA/Model-Optimizer/commit/58f6a438e295ddc50beb0a3f034633a1474537e8) | [#3659](https://github.com/NVIDIA/Model-Optimizer/pull/3659) | [@shengliangxu](https://github.com/shengliangxu) | `infra` | \[OMNIML-6666\] \[4/4\] Document the move of hf_ptq's helpers into the library |
 |  | 2026-12-05 | [d63def42](https://github.com/NVIDIA/Model-Optimizer/commit/d63def425b15f7f2a158617acf74a6b030bbc066) | [#3734](https://github.com/NVIDIA/Model-Optimizer/pull/3734) | [@hychiang-git](https://github.com/hychiang-git) | `core` `tests` `torch` | \[1/4\] Apply checked Megatron checkpoint layouts |
 | 🟠 | **2026-12-05** | **[aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168)** | **[#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728)** | **[@sychen52](https://github.com/sychen52)** | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | **\[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145** |
@@ -41,4 +43,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 31 PRs** | **Highlighted: 6**
+**Total: 33 PRs** | **Highlighted: 7**

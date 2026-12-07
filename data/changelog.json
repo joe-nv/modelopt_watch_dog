@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-07",
+    "commit": "ee23d96e825cbe286273df9db4e17fa8a749a0fc",
+    "pr_number": 3715,
+    "author": "haoxiz-nvidia",
+    "title": "[NVBug 6714779] Fix ONNX AutoCast on LLM exports with SimplifiedLayerNormalization and GQA",
+    "tags": [
+      "infra",
+      "onnx",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "commit": "1f2e3c62257a28c694cbc71040c00fbc6c3ef51c",
+    "pr_number": 3770,
+    "author": "kevalmorabia97",
+    "title": "Shard sequential experts' quantizer state with the expert TP group",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "commit": "58f6a438e295ddc50beb0a3f034633a1474537e8",
     "pr_number": 3659,
