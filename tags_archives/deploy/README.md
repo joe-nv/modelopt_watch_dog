@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [80cd91e4](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | [#3550](https://github.com/NVIDIA/Model-Optimizer/pull/3550) | [@joe-nv](https://github.com/joe-nv) | `deploy` `infra` `onnx` `tests` `torch` | \[6980696\] fix(deploy): encode TensorRT 11 graph precision |
 | 2026-11-02 | [509acae9](https://github.com/NVIDIA/Model-Optimizer/commit/509acae921bad5bcb6a1fb96a8cc5ceb4fb3f6b2) | [#3098](https://github.com/NVIDIA/Model-Optimizer/pull/3098) | [@kinjalpatel27](https://github.com/kinjalpatel27) | `deploy` `example` `vllm` | Document vLLM fakequant layer and backend support |
 | 2026-10-29 | [cfd4ace1](https://github.com/NVIDIA/Model-Optimizer/commit/cfd4ace121cc520f7b26324f00c44e3f43f9c87a) | [#3093](https://github.com/NVIDIA/Model-Optimizer/pull/3093) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `deploy` `docs` `example` `infra` `onnx` `quantization` `speculative_decoding` `tests` `torch` `vllm` | Drop version checks for long-unsupported dependency releases |
 | 2026-10-28 | [2297adca](https://github.com/NVIDIA/Model-Optimizer/commit/2297adca065dea36d70de4224803304c6d353b16) | [#3072](https://github.com/NVIDIA/Model-Optimizer/pull/3072) | [@rohansjoshi](https://github.com/rohansjoshi) | `core` `deploy` `diffusers` `distillation` `docs` `example` `export` `infra` `nas` `onnx` `pruning` `quantization` `sparsity` `speculative_decoding` `tests` `torch` `vllm` `windows` | \[Cherry-pick\] PRs #2817 #2671 #2892 #2876 #2910 #2911 #2919 #2904 #2937 #2928 #2885 #2908 #2929 #2950 #2972 #2877 #2951 #2816 #3005 #3012 #2971 #3015 #3006 #3026 #2988 #3028 #1860 #3030 #2612 #3033 #2653 #2599 #2655 #2618 #2868 #3032 #3027 #2869 #2984 #2975 #2345 #3020 #2997 |
@@ -69,4 +70,4 @@
 | 2026-01-26 | [38403095](https://github.com/NVIDIA/Model-Optimizer/commit/38403095c4a9829b14e0ce45c9b067c16a502b46) | [#731](https://github.com/NVIDIA/Model-Optimizer/pull/731) | [@galagam](https://github.com/galagam) | `deploy` `infra` `onnx` `torch` | \[5725362\] AutoCast Fixes for models with external data |
 
 ---
-**Total: 63 PRs**
+**Total: 64 PRs**

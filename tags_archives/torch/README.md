@@ -4,6 +4,10 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [aed25ca2](https://github.com/NVIDIA/Model-Optimizer/commit/aed25ca26e32ffa9468afad362092aba52077fe5) | [#3778](https://github.com/NVIDIA/Model-Optimizer/pull/3778) | [@cjluo-nv](https://github.com/cjluo-nv) | `export` `infra` `quantization` `tests` `torch` | \[NVBug 7141993\] Calibrate native FP8 linears on their scaled weights and refuse GPTQ/imatrix on them |
+| 2026-12-08 | [47353419](https://github.com/NVIDIA/Model-Optimizer/commit/47353419cb01e8322b71dd7df993e662a46b69c3) | [#3705](https://github.com/NVIDIA/Model-Optimizer/pull/3705) | [@hychiang-git](https://github.com/hychiang-git) | `core` `example` `infra` `quantization` `tests` `torch` | \[OMNIML-6689\] Align Megatron MoE FC2 calibration with serving by default |
+| 2026-12-08 | [5780528c](https://github.com/NVIDIA/Model-Optimizer/commit/5780528c83eb541a6af6d3dfef2266e84b1c6d05) | [#3784](https://github.com/NVIDIA/Model-Optimizer/pull/3784) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Deprecate modelopt.torch.opt.plugins.mcore_dist_checkpointing with a FutureWarning |
+| 2026-12-08 | [80cd91e4](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | [#3550](https://github.com/NVIDIA/Model-Optimizer/pull/3550) | [@joe-nv](https://github.com/joe-nv) | `deploy` `infra` `onnx` `tests` `torch` | \[6980696\] fix(deploy): encode TensorRT 11 graph precision |
 | 2026-12-07 | [1f2e3c62](https://github.com/NVIDIA/Model-Optimizer/commit/1f2e3c62257a28c694cbc71040c00fbc6c3ef51c) | [#3770](https://github.com/NVIDIA/Model-Optimizer/pull/3770) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Shard sequential experts' quantizer state with the expert TP group |
 | 2026-12-05 | [d63def42](https://github.com/NVIDIA/Model-Optimizer/commit/d63def425b15f7f2a158617acf74a6b030bbc066) | [#3734](https://github.com/NVIDIA/Model-Optimizer/pull/3734) | [@hychiang-git](https://github.com/hychiang-git) | `core` `tests` `torch` | \[1/4\] Apply checked Megatron checkpoint layouts |
 | 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
@@ -771,4 +775,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 765 PRs**
+**Total: 769 PRs**

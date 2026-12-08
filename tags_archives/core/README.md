@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [47353419](https://github.com/NVIDIA/Model-Optimizer/commit/47353419cb01e8322b71dd7df993e662a46b69c3) | [#3705](https://github.com/NVIDIA/Model-Optimizer/pull/3705) | [@hychiang-git](https://github.com/hychiang-git) | `core` `example` `infra` `quantization` `tests` `torch` | \[OMNIML-6689\] Align Megatron MoE FC2 calibration with serving by default |
+| 2026-12-08 | [5780528c](https://github.com/NVIDIA/Model-Optimizer/commit/5780528c83eb541a6af6d3dfef2266e84b1c6d05) | [#3784](https://github.com/NVIDIA/Model-Optimizer/pull/3784) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Deprecate modelopt.torch.opt.plugins.mcore_dist_checkpointing with a FutureWarning |
 | 2026-12-07 | [1f2e3c62](https://github.com/NVIDIA/Model-Optimizer/commit/1f2e3c62257a28c694cbc71040c00fbc6c3ef51c) | [#3770](https://github.com/NVIDIA/Model-Optimizer/pull/3770) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Shard sequential experts' quantizer state with the expert TP group |
 | 2026-12-05 | [d63def42](https://github.com/NVIDIA/Model-Optimizer/commit/d63def425b15f7f2a158617acf74a6b030bbc066) | [#3734](https://github.com/NVIDIA/Model-Optimizer/pull/3734) | [@hychiang-git](https://github.com/hychiang-git) | `core` `tests` `torch` | \[1/4\] Apply checked Megatron checkpoint layouts |
 | 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
@@ -281,4 +283,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 275 PRs**
+**Total: 277 PRs**

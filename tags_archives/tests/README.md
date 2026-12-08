@@ -4,6 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [aed25ca2](https://github.com/NVIDIA/Model-Optimizer/commit/aed25ca26e32ffa9468afad362092aba52077fe5) | [#3778](https://github.com/NVIDIA/Model-Optimizer/pull/3778) | [@cjluo-nv](https://github.com/cjluo-nv) | `export` `infra` `quantization` `tests` `torch` | \[NVBug 7141993\] Calibrate native FP8 linears on their scaled weights and refuse GPTQ/imatrix on them |
+| 2026-12-08 | [282db57b](https://github.com/NVIDIA/Model-Optimizer/commit/282db57b281ac19f20117e5bee6a61a426556d1d) | [#3549](https://github.com/NVIDIA/Model-Optimizer/pull/3549) | [@joe-nv](https://github.com/joe-nv) | `infra` `onnx` `quantization` `tests` | fix(onnx): allow CPU PTQ without a CUDA device |
+| 2026-12-08 | [47353419](https://github.com/NVIDIA/Model-Optimizer/commit/47353419cb01e8322b71dd7df993e662a46b69c3) | [#3705](https://github.com/NVIDIA/Model-Optimizer/pull/3705) | [@hychiang-git](https://github.com/hychiang-git) | `core` `example` `infra` `quantization` `tests` `torch` | \[OMNIML-6689\] Align Megatron MoE FC2 calibration with serving by default |
+| 2026-12-08 | [5780528c](https://github.com/NVIDIA/Model-Optimizer/commit/5780528c83eb541a6af6d3dfef2266e84b1c6d05) | [#3784](https://github.com/NVIDIA/Model-Optimizer/pull/3784) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Deprecate modelopt.torch.opt.plugins.mcore_dist_checkpointing with a FutureWarning |
+| 2026-12-08 | [80cd91e4](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | [#3550](https://github.com/NVIDIA/Model-Optimizer/pull/3550) | [@joe-nv](https://github.com/joe-nv) | `deploy` `infra` `onnx` `tests` `torch` | \[6980696\] fix(deploy): encode TensorRT 11 graph precision |
 | 2026-12-07 | [ee23d96e](https://github.com/NVIDIA/Model-Optimizer/commit/ee23d96e825cbe286273df9db4e17fa8a749a0fc) | [#3715](https://github.com/NVIDIA/Model-Optimizer/pull/3715) | [@haoxiz-nvidia](https://github.com/haoxiz-nvidia) | `infra` `onnx` `tests` | \[NVBug 6714779\] Fix ONNX AutoCast on LLM exports with SimplifiedLayerNormalization and GQA |
 | 2026-12-07 | [1f2e3c62](https://github.com/NVIDIA/Model-Optimizer/commit/1f2e3c62257a28c694cbc71040c00fbc6c3ef51c) | [#3770](https://github.com/NVIDIA/Model-Optimizer/pull/3770) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Shard sequential experts' quantizer state with the expert TP group |
 | 2026-12-05 | [d63def42](https://github.com/NVIDIA/Model-Optimizer/commit/d63def425b15f7f2a158617acf74a6b030bbc066) | [#3734](https://github.com/NVIDIA/Model-Optimizer/pull/3734) | [@hychiang-git](https://github.com/hychiang-git) | `core` `tests` `torch` | \[1/4\] Apply checked Megatron checkpoint layouts |
@@ -761,4 +766,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 755 PRs**
+**Total: 760 PRs**

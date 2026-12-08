@@ -4,6 +4,9 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [aed25ca2](https://github.com/NVIDIA/Model-Optimizer/commit/aed25ca26e32ffa9468afad362092aba52077fe5) | [#3778](https://github.com/NVIDIA/Model-Optimizer/pull/3778) | [@cjluo-nv](https://github.com/cjluo-nv) | `export` `infra` `quantization` `tests` `torch` | \[NVBug 7141993\] Calibrate native FP8 linears on their scaled weights and refuse GPTQ/imatrix on them |
+| 2026-12-08 | [282db57b](https://github.com/NVIDIA/Model-Optimizer/commit/282db57b281ac19f20117e5bee6a61a426556d1d) | [#3549](https://github.com/NVIDIA/Model-Optimizer/pull/3549) | [@joe-nv](https://github.com/joe-nv) | `infra` `onnx` `quantization` `tests` | fix(onnx): allow CPU PTQ without a CUDA device |
+| 2026-12-08 | [47353419](https://github.com/NVIDIA/Model-Optimizer/commit/47353419cb01e8322b71dd7df993e662a46b69c3) | [#3705](https://github.com/NVIDIA/Model-Optimizer/pull/3705) | [@hychiang-git](https://github.com/hychiang-git) | `core` `example` `infra` `quantization` `tests` `torch` | \[OMNIML-6689\] Align Megatron MoE FC2 calibration with serving by default |
 | 2026-12-07 | [1f2e3c62](https://github.com/NVIDIA/Model-Optimizer/commit/1f2e3c62257a28c694cbc71040c00fbc6c3ef51c) | [#3770](https://github.com/NVIDIA/Model-Optimizer/pull/3770) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Shard sequential experts' quantizer state with the expert TP group |
 | 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
 | 2026-12-04 | [d666be6a](https://github.com/NVIDIA/Model-Optimizer/commit/d666be6a2c8f35715a0ce534b92bd3b32d09479c) | [#3456](https://github.com/NVIDIA/Model-Optimizer/pull/3456) | [@Separius](https://github.com/Separius) | `core` `distillation` `infra` `quantization` `tests` `torch` | \[4/19\] \[OMNIML-5967\] Add streaming IQ Bypass with Lion defaults |
@@ -455,4 +458,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 449 PRs**
+**Total: 452 PRs**

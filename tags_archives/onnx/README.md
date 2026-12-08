@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [282db57b](https://github.com/NVIDIA/Model-Optimizer/commit/282db57b281ac19f20117e5bee6a61a426556d1d) | [#3549](https://github.com/NVIDIA/Model-Optimizer/pull/3549) | [@joe-nv](https://github.com/joe-nv) | `infra` `onnx` `quantization` `tests` | fix(onnx): allow CPU PTQ without a CUDA device |
+| 2026-12-08 | [80cd91e4](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | [#3550](https://github.com/NVIDIA/Model-Optimizer/pull/3550) | [@joe-nv](https://github.com/joe-nv) | `deploy` `infra` `onnx` `tests` `torch` | \[6980696\] fix(deploy): encode TensorRT 11 graph precision |
 | 2026-12-07 | [ee23d96e](https://github.com/NVIDIA/Model-Optimizer/commit/ee23d96e825cbe286273df9db4e17fa8a749a0fc) | [#3715](https://github.com/NVIDIA/Model-Optimizer/pull/3715) | [@haoxiz-nvidia](https://github.com/haoxiz-nvidia) | `infra` `onnx` `tests` | \[NVBug 6714779\] Fix ONNX AutoCast on LLM exports with SimplifiedLayerNormalization and GQA |
 | 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
 | 2026-12-04 | [7f1f1e09](https://github.com/NVIDIA/Model-Optimizer/commit/7f1f1e099d81716a69d8841aec9fdd678eff981c) | [#3552](https://github.com/NVIDIA/Model-Optimizer/pull/3552) | [@joe-nv](https://github.com/joe-nv) | `infra` `onnx` `quantization` `tests` | \[7125727\] fix(onnx): reject conflicting AutoTune resumes |
@@ -159,4 +161,4 @@
 | 2026-01-13 | [b4c77c0d](https://github.com/NVIDIA/Model-Optimizer/commit/b4c77c0d9b79a2ffdae554720ab70aa8d428aab5) | [#777](https://github.com/NVIDIA/Model-Optimizer/pull/777) | [@ajrasane](https://github.com/ajrasane) | `onnx` `quantization` | \[NVBUG 5801937\] Disable dq_only by default |
 
 ---
-**Total: 153 PRs**
+**Total: 155 PRs**

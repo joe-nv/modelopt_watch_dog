@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-08 | [aed25ca2](https://github.com/NVIDIA/Model-Optimizer/commit/aed25ca26e32ffa9468afad362092aba52077fe5) | [#3778](https://github.com/NVIDIA/Model-Optimizer/pull/3778) | [@cjluo-nv](https://github.com/cjluo-nv) | `export` `infra` `quantization` `tests` `torch` | \[NVBug 7141993\] Calibrate native FP8 linears on their scaled weights and refuse GPTQ/imatrix on them |
 | 2026-12-05 | [aa2644aa](https://github.com/NVIDIA/Model-Optimizer/commit/aa2644aa61072a1e6369acc64b8f952806dea168) | [#3728](https://github.com/NVIDIA/Model-Optimizer/pull/3728) | [@sychen52](https://github.com/sychen52) | `core` `docs` `export` `infra` `onnx` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3535 #3520 #3519 #3685 #3670 #3552 #3704 #3694 #3639 #3145 |
 | 2026-12-04 | [b018e68b](https://github.com/NVIDIA/Model-Optimizer/commit/b018e68b33b1989b446c23942b7464363f064822) | [#3719](https://github.com/NVIDIA/Model-Optimizer/pull/3719) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `quantization` `tests` `torch` | Export GGML / IQ formats through Megatron-Bridge |
 | 2026-12-04 | [91fb8a9a](https://github.com/NVIDIA/Model-Optimizer/commit/91fb8a9a272b488e265cdd089fb421bb48d67233) | [#3145](https://github.com/NVIDIA/Model-Optimizer/pull/3145) | [@ajrasane](https://github.com/ajrasane) | `export` `infra` `onnx` `tests` | \[1/4\] \[6466805\] Support canonical Dynamo weight packing and finalization |
@@ -258,4 +259,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 252 PRs**
+**Total: 253 PRs**

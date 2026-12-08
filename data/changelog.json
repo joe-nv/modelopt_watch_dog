@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-08",
+    "commit": "aed25ca26e32ffa9468afad362092aba52077fe5",
+    "pr_number": 3778,
+    "author": "cjluo-nv",
+    "title": "[NVBug 7141993] Calibrate native FP8 linears on their scaled weights and refuse GPTQ/imatrix on them",
+    "tags": [
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "commit": "282db57b281ac19f20117e5bee6a61a426556d1d",
+    "pr_number": 3549,
+    "author": "joe-nv",
+    "title": "fix(onnx): allow CPU PTQ without a CUDA device",
+    "tags": [
+      "infra",
+      "onnx",
+      "quantization",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "commit": "47353419cb01e8322b71dd7df993e662a46b69c3",
+    "pr_number": 3705,
+    "author": "hychiang-git",
+    "title": "[OMNIML-6689] Align Megatron MoE FC2 calibration with serving by default",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "commit": "5780528c83eb541a6af6d3dfef2266e84b1c6d05",
+    "pr_number": 3784,
+    "author": "kevalmorabia97",
+    "title": "Deprecate modelopt.torch.opt.plugins.mcore_dist_checkpointing with a FutureWarning",
+    "tags": [
+      "core",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "commit": "80cd91e419908ce0c875f2ad9bb12112279f55d0",
+    "pr_number": 3550,
+    "author": "joe-nv",
+    "title": "[6980696] fix(deploy): encode TensorRT 11 graph precision",
+    "tags": [
+      "deploy",
+      "infra",
+      "onnx",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "commit": "5b7b3bce7e495f38ebcea17ace0e57a307308769",
+    "pr_number": 3785,
+    "author": "kevalmorabia97",
+    "title": "Block on CodeRabbit Major and Critical findings only",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "commit": "ee23d96e825cbe286273df9db4e17fa8a749a0fc",
     "pr_number": 3715,
