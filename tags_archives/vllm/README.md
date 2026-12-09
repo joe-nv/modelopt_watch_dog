@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-09 | [2d66afcb](https://github.com/NVIDIA/Model-Optimizer/commit/2d66afcb22494c52607a268d2de7ae0b3309a0d9) | [#3798](https://github.com/NVIDIA/Model-Optimizer/pull/3798) | [@yingguo-trt](https://github.com/yingguo-trt) | `deploy` `example` `infra` `tests` `vllm` | \[NVBug 7221080\] Commit extensible KV-cache blocks during vLLM fakequant calibration |
+| 2026-12-09 | [4281c4dc](https://github.com/NVIDIA/Model-Optimizer/commit/4281c4dcd4b083d671d6eb7f6b2a247f9097297b) | [#3732](https://github.com/NVIDIA/Model-Optimizer/pull/3732) | [@mxinO](https://github.com/mxinO) | `deploy` `example` `export` `infra` `quantization` `sparsity` `tests` `torch` `vllm` | Simulate the FP8 read of NVFP4 KV caches (fp8_upcast) and make it the NVFP4 KV default |
 | 2026-11-02 | [509acae9](https://github.com/NVIDIA/Model-Optimizer/commit/509acae921bad5bcb6a1fb96a8cc5ceb4fb3f6b2) | [#3098](https://github.com/NVIDIA/Model-Optimizer/pull/3098) | [@kinjalpatel27](https://github.com/kinjalpatel27) | `deploy` `example` `vllm` | Document vLLM fakequant layer and backend support |
 | 2026-10-29 | [cfd4ace1](https://github.com/NVIDIA/Model-Optimizer/commit/cfd4ace121cc520f7b26324f00c44e3f43f9c87a) | [#3093](https://github.com/NVIDIA/Model-Optimizer/pull/3093) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `deploy` `docs` `example` `infra` `onnx` `quantization` `speculative_decoding` `tests` `torch` `vllm` | Drop version checks for long-unsupported dependency releases |
 | 2026-10-28 | [2297adca](https://github.com/NVIDIA/Model-Optimizer/commit/2297adca065dea36d70de4224803304c6d353b16) | [#3072](https://github.com/NVIDIA/Model-Optimizer/pull/3072) | [@rohansjoshi](https://github.com/rohansjoshi) | `core` `deploy` `diffusers` `distillation` `docs` `example` `export` `infra` `nas` `onnx` `pruning` `quantization` `sparsity` `speculative_decoding` `tests` `torch` `vllm` `windows` | \[Cherry-pick\] PRs #2817 #2671 #2892 #2876 #2910 #2911 #2919 #2904 #2937 #2928 #2885 #2908 #2929 #2950 #2972 #2877 #2951 #2816 #3005 #3012 #2971 #3015 #3006 #3026 #2988 #3028 #1860 #3030 #2612 #3033 #2653 #2599 #2655 #2618 #2868 #3032 #3027 #2869 #2984 #2975 #2345 #3020 #2997 |
@@ -44,4 +46,4 @@
 | 2026-03-24 | [a108883c](https://github.com/NVIDIA/Model-Optimizer/commit/a108883ccad9ae1cec059d9c0eae935d00b7d316) | [#1068](https://github.com/NVIDIA/Model-Optimizer/pull/1068) | [@Fridah-nv](https://github.com/Fridah-nv) | `deploy` `eval` `example` `quantization` `torch` `vllm` | Fridah/kinjal/vllm modelopt reload |
 
 ---
-**Total: 38 PRs**
+**Total: 40 PRs**

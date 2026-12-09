@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-09 | [4281c4dc](https://github.com/NVIDIA/Model-Optimizer/commit/4281c4dcd4b083d671d6eb7f6b2a247f9097297b) | [#3732](https://github.com/NVIDIA/Model-Optimizer/pull/3732) | [@mxinO](https://github.com/mxinO) | `deploy` `example` `export` `infra` `quantization` `sparsity` `tests` `torch` `vllm` | Simulate the FP8 read of NVFP4 KV caches (fp8_upcast) and make it the NVFP4 KV default |
 | 2026-12-03 | [d5722cd6](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | [#3663](https://github.com/NVIDIA/Model-Optimizer/pull/3663) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `sparsity` `tests` `torch` | Fix grouped per-channel amax and sparse SwiGLU masks at another TP size |
 | 2026-12-03 | [36601d09](https://github.com/NVIDIA/Model-Optimizer/commit/36601d09cae0e6ee8deb46803d5ed6ef72ac74ed) | [#3687](https://github.com/NVIDIA/Model-Optimizer/pull/3687) | [@sohailshk](https://github.com/sohailshk) | `sparsity` `tests` `torch` | Report the unsupported sparsity pattern instead of raising AttributeError |
 | 2026-10-29 | [4bf3d000](https://github.com/NVIDIA/Model-Optimizer/commit/4bf3d0005e26e7cf796d03f9e4fbd19abc73ce08) | [#3092](https://github.com/NVIDIA/Model-Optimizer/pull/3092) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `diffusers` `example` `export` `infra` `quantization` `sparsity` `speculative_decoding` `tests` `torch` | Bump diffusers to \>=0.37 and other \[hf\] floors; drop older-version code paths |
@@ -64,4 +65,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 58 PRs**
+**Total: 59 PRs**

@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-09 | [2d66afcb](https://github.com/NVIDIA/Model-Optimizer/commit/2d66afcb22494c52607a268d2de7ae0b3309a0d9) | [#3798](https://github.com/NVIDIA/Model-Optimizer/pull/3798) | [@yingguo-trt](https://github.com/yingguo-trt) | `deploy` `example` `infra` `tests` `vllm` | \[NVBug 7221080\] Commit extensible KV-cache blocks during vLLM fakequant calibration |
+| 2026-12-09 | [4281c4dc](https://github.com/NVIDIA/Model-Optimizer/commit/4281c4dcd4b083d671d6eb7f6b2a247f9097297b) | [#3732](https://github.com/NVIDIA/Model-Optimizer/pull/3732) | [@mxinO](https://github.com/mxinO) | `deploy` `example` `export` `infra` `quantization` `sparsity` `tests` `torch` `vllm` | Simulate the FP8 read of NVFP4 KV caches (fp8_upcast) and make it the NVFP4 KV default |
 | 2026-12-08 | [80cd91e4](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | [#3550](https://github.com/NVIDIA/Model-Optimizer/pull/3550) | [@joe-nv](https://github.com/joe-nv) | `deploy` `infra` `onnx` `tests` `torch` | \[6980696\] fix(deploy): encode TensorRT 11 graph precision |
 | 2026-11-02 | [509acae9](https://github.com/NVIDIA/Model-Optimizer/commit/509acae921bad5bcb6a1fb96a8cc5ceb4fb3f6b2) | [#3098](https://github.com/NVIDIA/Model-Optimizer/pull/3098) | [@kinjalpatel27](https://github.com/kinjalpatel27) | `deploy` `example` `vllm` | Document vLLM fakequant layer and backend support |
 | 2026-10-29 | [cfd4ace1](https://github.com/NVIDIA/Model-Optimizer/commit/cfd4ace121cc520f7b26324f00c44e3f43f9c87a) | [#3093](https://github.com/NVIDIA/Model-Optimizer/pull/3093) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `deploy` `docs` `example` `infra` `onnx` `quantization` `speculative_decoding` `tests` `torch` `vllm` | Drop version checks for long-unsupported dependency releases |
@@ -70,4 +72,4 @@
 | 2026-01-26 | [38403095](https://github.com/NVIDIA/Model-Optimizer/commit/38403095c4a9829b14e0ce45c9b067c16a502b46) | [#731](https://github.com/NVIDIA/Model-Optimizer/pull/731) | [@galagam](https://github.com/galagam) | `deploy` `infra` `onnx` `torch` | \[5725362\] AutoCast Fixes for models with external data |
 
 ---
-**Total: 64 PRs**
+**Total: 66 PRs**

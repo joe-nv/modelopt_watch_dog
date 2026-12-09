@@ -1,5 +1,252 @@
 [
   {
+    "date": "2026-12-09",
+    "commit": "93fdf94f4642de0236b5dbb21f91820eaa7bdd07",
+    "pr_number": 3774,
+    "author": "kevalmorabia97",
+    "title": "Warn when the Megatron-Bridge export example falls back to the deprecated exporter",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "2d66afcb22494c52607a268d2de7ae0b3309a0d9",
+    "pr_number": 3798,
+    "author": "yingguo-trt",
+    "title": "[NVBug 7221080] Commit extensible KV-cache blocks during vLLM fakequant calibration",
+    "tags": [
+      "deploy",
+      "example",
+      "infra",
+      "tests",
+      "vllm"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "471cd83687a4b05a85ce0ebef947f8f61a50ae6d",
+    "pr_number": 3736,
+    "author": "hychiang-git",
+    "title": "[3/4] Share main-model HF export configuration and checks",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "fd27ccf5b48538db4e60c7b241481d57ff49dd89",
+    "pr_number": 3682,
+    "author": "danielkorzekwa",
+    "title": "[OMNIML-6679] Add QAKTO loop-escape ablation",
+    "tags": [
+      "core",
+      "example",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "65826c0872f7ff70d58b50eafc0fb60f9a07ff2a",
+    "pr_number": 3577,
+    "author": "talorabr",
+    "title": "[1/5] Add native DeepSeek-V4 checkpoint conversion utilities",
+    "tags": [
+      "example",
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "2385726f4c387a5d0d116f50403fcae08e34e9d5",
+    "pr_number": 3573,
+    "author": "talorabr",
+    "title": "[2/5] Prevent future-state leakage in HSM token alignment",
+    "tags": [
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "d5b21416879c99b16eac527c606b72ae3119136e",
+    "pr_number": 3411,
+    "author": "h-guo18",
+    "title": "Add a skill that measures drafter acceptance length with AIPerf",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "f3713dd9b0d0de2da3d1808060d0848d1b088b04",
+    "pr_number": 3791,
+    "author": "kevalmorabia97",
+    "title": "Add stable Megatron-LM checkpoint hooks for ModelOpt state",
+    "tags": [
+      "core",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "4281c4dcd4b083d671d6eb7f6b2a247f9097297b",
+    "pr_number": 3732,
+    "author": "mxinO",
+    "title": "Simulate the FP8 read of NVFP4 KV caches (fp8_upcast) and make it the NVFP4 KV default",
+    "tags": [
+      "deploy",
+      "example",
+      "export",
+      "infra",
+      "quantization",
+      "sparsity",
+      "tests",
+      "torch",
+      "vllm"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "50735d9f830702ee6a14a10fb1e7c7fdefa71b2f",
+    "pr_number": 3802,
+    "author": "kevalmorabia97",
+    "title": "Refuse calibrated quantizer state a Megatron checkpoint wouldn't save",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "ed0231b4ab645ef6379a2f329e018eb9c6cf0cfa",
+    "pr_number": 3727,
+    "author": "hychiang-git",
+    "title": "[4/4] Prefer Bridge for main-model HF export",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "1e311bdc76f1b37871980a42abc1ad6126e0e12b",
+    "pr_number": 3804,
+    "author": "kevalmorabia97",
+    "title": "Remove the deprecated Megatron importer import_mcore_gpt_from_hf",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "b8820e639ee18b4af681c0948e64c388e53e7736",
+    "pr_number": 3738,
+    "author": "avalliappan-nvidia",
+    "title": "feat(speculative): train DFlash drafts at a width other than the target's",
+    "tags": [
+      "example",
+      "export",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "03da430f3abf1681223dab35373f0e9646073265",
+    "pr_number": 2749,
+    "author": "shengliangxu",
+    "title": "[OMNIML-6079] [2/3] Add the Kimi-K3 expert-parallel adapter",
+    "tags": [
+      "core",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "5c41c4d475fee937da54640fa683f6fca665bf2e",
+    "pr_number": 1054,
+    "author": "RinZ27",
+    "title": "security(peft): enforce torch.nn.init prefix validation",
+    "tags": [
+      "infra",
+      "peft",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "edc5521e9657efb9922d33110521cf9ccc64ca8b",
+    "pr_number": 3805,
+    "author": "hychiang-git",
+    "title": "Keep functional GGML HF metadata in per-layer runtime format",
+    "tags": [
+      "export",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "4dd064dd8975c5245b7aee694838986335761d8a",
+    "pr_number": 3795,
+    "author": "Fridah-nv",
+    "title": "Add PRQ weight fake quantization backend",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "commit": "d51201bb7cd3055a04487778e509e568115c2729",
+    "pr_number": 3808,
+    "author": "kevalmorabia97",
+    "title": "Keep load_multimodal_components and the deprecated sidecar copy from reading files outside the checkpoint",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "commit": "aed25ca26e32ffa9468afad362092aba52077fe5",
     "pr_number": 3778,
