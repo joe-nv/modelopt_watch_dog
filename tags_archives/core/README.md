@@ -4,6 +4,10 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-10 | [2be754f9](https://github.com/NVIDIA/Model-Optimizer/commit/2be754f91b8ac22d3754f7d2cfb28c1c771d0580) | [#3575](https://github.com/NVIDIA/Model-Optimizer/pull/3575) | [@talorabr](https://github.com/talorabr) | `core` `example` `infra` `speculative_decoding` `tests` `torch` | \[3/5\] Add DeepSeek-V4 native MTP adapter |
+| 2026-12-10 | [9fa4c562](https://github.com/NVIDIA/Model-Optimizer/commit/9fa4c5620d10a75c2beebc2037788ebd856ef05b) | [#2895](https://github.com/NVIDIA/Model-Optimizer/pull/2895) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `speculative_decoding` `tests` `torch` | fix: make the VLM pixel cap bind for images, and warn on an empty assistant mask |
+| 2026-12-10 | [3f8465d3](https://github.com/NVIDIA/Model-Optimizer/commit/3f8465d33a633bc3c253260012a2431df1741050) | [#3556](https://github.com/NVIDIA/Model-Optimizer/pull/3556) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `infra` `quantization` `tests` `torch` | fix(quantization): hand TE attention one Q/K/V layout under KV-cache quant |
+| 2026-12-10 | [377b40e7](https://github.com/NVIDIA/Model-Optimizer/commit/377b40e7e0052f3e5dc71d5b3cd26bb2ea7bdb65) | [#3803](https://github.com/NVIDIA/Model-Optimizer/pull/3803) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `tests` `torch` | Warn when exporting MoE experts quantized in more than one format |
 | 2026-12-09 | [93fdf94f](https://github.com/NVIDIA/Model-Optimizer/commit/93fdf94f4642de0236b5dbb21f91820eaa7bdd07) | [#3774](https://github.com/NVIDIA/Model-Optimizer/pull/3774) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `infra` `tests` `torch` | Warn when the Megatron-Bridge export example falls back to the deprecated exporter |
 | 2026-12-09 | [471cd836](https://github.com/NVIDIA/Model-Optimizer/commit/471cd83687a4b05a85ce0ebef947f8f61a50ae6d) | [#3736](https://github.com/NVIDIA/Model-Optimizer/pull/3736) | [@hychiang-git](https://github.com/hychiang-git) | `core` `export` `infra` `tests` `torch` | \[3/4\] Share main-model HF export configuration and checks |
 | 2026-12-09 | [fd27ccf5](https://github.com/NVIDIA/Model-Optimizer/commit/fd27ccf5b48538db4e60c7b241481d57ff49dd89) | [#3682](https://github.com/NVIDIA/Model-Optimizer/pull/3682) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `core` `example` `torch` | \[OMNIML-6679\] Add QAKTO loop-escape ablation |
@@ -293,4 +297,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 287 PRs**
+**Total: 291 PRs**

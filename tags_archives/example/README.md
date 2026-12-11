@@ -4,6 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-10 | [c65c9964](https://github.com/NVIDIA/Model-Optimizer/commit/c65c9964b3ef4a997e9fbd617ae599baa51aa101) | [#3534](https://github.com/NVIDIA/Model-Optimizer/pull/3534) | [@jzh26](https://github.com/jzh26) | `example` `infra` `quantization` `tests` `torch` | NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export |
+| 2026-12-10 | [989ba297](https://github.com/NVIDIA/Model-Optimizer/commit/989ba297bfaabb181bb9a8ef897bc00fd664d25f) | [#3729](https://github.com/NVIDIA/Model-Optimizer/pull/3729) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Add offline acceptance length evaluation for external drafts |
+| 2026-12-10 | [2be754f9](https://github.com/NVIDIA/Model-Optimizer/commit/2be754f91b8ac22d3754f7d2cfb28c1c771d0580) | [#3575](https://github.com/NVIDIA/Model-Optimizer/pull/3575) | [@talorabr](https://github.com/talorabr) | `core` `example` `infra` `speculative_decoding` `tests` `torch` | \[3/5\] Add DeepSeek-V4 native MTP adapter |
+| 2026-12-10 | [f10a8b48](https://github.com/NVIDIA/Model-Optimizer/commit/f10a8b4863a3891dc7c78a5506d9faaa464a3e0c) | [#3787](https://github.com/NVIDIA/Model-Optimizer/pull/3787) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Add a held-out eval split for sparse-policy external draft training |
+| 2026-12-10 | [b6362e85](https://github.com/NVIDIA/Model-Optimizer/commit/b6362e853541b5ac8b6b576c76302749648eedb5) | [#3799](https://github.com/NVIDIA/Model-Optimizer/pull/3799) | [@aimee-hou](https://github.com/aimee-hou) | `eval` `example` `onnx` `quantization` `windows` | \[NVBug 7221487\] Update torch and transformers versions in Windows exa… |
 | 2026-12-09 | [93fdf94f](https://github.com/NVIDIA/Model-Optimizer/commit/93fdf94f4642de0236b5dbb21f91820eaa7bdd07) | [#3774](https://github.com/NVIDIA/Model-Optimizer/pull/3774) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `infra` `tests` `torch` | Warn when the Megatron-Bridge export example falls back to the deprecated exporter |
 | 2026-12-09 | [2d66afcb](https://github.com/NVIDIA/Model-Optimizer/commit/2d66afcb22494c52607a268d2de7ae0b3309a0d9) | [#3798](https://github.com/NVIDIA/Model-Optimizer/pull/3798) | [@yingguo-trt](https://github.com/yingguo-trt) | `deploy` `example` `infra` `tests` `vllm` | \[NVBug 7221080\] Commit extensible KV-cache blocks during vLLM fakequant calibration |
 | 2026-12-09 | [fd27ccf5](https://github.com/NVIDIA/Model-Optimizer/commit/fd27ccf5b48538db4e60c7b241481d57ff49dd89) | [#3682](https://github.com/NVIDIA/Model-Optimizer/pull/3682) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `core` `example` `torch` | \[OMNIML-6679\] Add QAKTO loop-escape ablation |
@@ -412,4 +417,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 406 PRs**
+**Total: 411 PRs**

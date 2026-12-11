@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-12-11",
+    "commit": "4a4b4c6a933accd064079bf719fb8952ca98f83d",
+    "pr_number": 3378,
+    "author": "yeyu-nvidia",
+    "title": "Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino)",
+    "tags": [
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "commit": "be1bfe5af2643c7746b826b0d705f4cd63c23b66",
+    "pr_number": 3825,
+    "author": "Fridah-nv",
+    "title": "[minor][fix] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "356b061dd30b18bba1c6d18463f39821b87ca097",
+    "pr_number": 3716,
+    "author": "joe-nv",
+    "title": "test(onnx): expand unit test coverage for quantization and graph surgery",
+    "tags": [
+      "onnx",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "c65c9964b3ef4a997e9fbd617ae599baa51aa101",
+    "pr_number": 3534,
+    "author": "jzh26",
+    "title": "NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export",
+    "tags": [
+      "example",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "989ba297bfaabb181bb9a8ef897bc00fd664d25f",
+    "pr_number": 3729,
+    "author": "phicksy",
+    "title": "Add offline acceptance length evaluation for external drafts",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "ee49290ba29b24f8d3d450dd9eb85f3698b58d35",
+    "pr_number": 3800,
+    "author": "h-guo18",
+    "title": "Suggestion for #3575: move the DSV4 MTP adapter into the model library",
+    "tags": [
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "2be754f91b8ac22d3754f7d2cfb28c1c771d0580",
+    "pr_number": 3575,
+    "author": "talorabr",
+    "title": "[3/5] Add DeepSeek-V4 native MTP adapter",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "f10a8b4863a3891dc7c78a5506d9faaa464a3e0c",
+    "pr_number": 3787,
+    "author": "phicksy",
+    "title": "Add a held-out eval split for sparse-policy external draft training",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "9fa4c5620d10a75c2beebc2037788ebd856ef05b",
+    "pr_number": 2895,
+    "author": "yeyu-nvidia",
+    "title": "fix: make the VLM pixel cap bind for images, and warn on an empty assistant mask",
+    "tags": [
+      "core",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "3f8465d33a633bc3c253260012a2431df1741050",
+    "pr_number": 3556,
+    "author": "yeyu-nvidia",
+    "title": "fix(quantization): hand TE attention one Q/K/V layout under KV-cache quant",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "bdccf223ec8334c6dd15d78ad91d7777683ed9b2",
+    "pr_number": 3061,
+    "author": "yeyu-nvidia",
+    "title": "fix: name LiLiCorr reranker MLPs as the serving loaders do",
+    "tags": [
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "b6362e853541b5ac8b6b576c76302749648eedb5",
+    "pr_number": 3799,
+    "author": "aimee-hou",
+    "title": "[NVBug 7221487] Update torch and transformers versions in Windows exa…",
+    "tags": [
+      "eval",
+      "example",
+      "onnx",
+      "quantization",
+      "windows"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "377b40e7e0052f3e5dc71d5b3cd26bb2ea7bdb65",
+    "pr_number": 3803,
+    "author": "kevalmorabia97",
+    "title": "Warn when exporting MoE experts quantized in more than one format",
+    "tags": [
+      "core",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "a5a141483767de9a67129782fe325783bbca887d",
+    "pr_number": 3796,
+    "author": "mxinO",
+    "title": "Add an opt-in q_fp8_cast unit that casts the attention query to FP8",
+    "tags": [
+      "infra",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "commit": "3183e37d81874920b73200d48733263a11dbed7c",
+    "pr_number": 3701,
+    "author": "meenchen",
+    "title": "Calibrate MTP heads that the model forward skips",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "commit": "93fdf94f4642de0236b5dbb21f91820eaa7bdd07",
     "pr_number": 3774,

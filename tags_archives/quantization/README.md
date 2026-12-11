@@ -4,6 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-11 | [be1bfe5a](https://github.com/NVIDIA/Model-Optimizer/commit/be1bfe5af2643c7746b826b0d705f4cd63c23b66) | [#3825](https://github.com/NVIDIA/Model-Optimizer/pull/3825) | [@Fridah-nv](https://github.com/Fridah-nv) | `infra` `quantization` `tests` `torch` | \[minor\]\[fix\] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89 |
+| 2026-12-10 | [c65c9964](https://github.com/NVIDIA/Model-Optimizer/commit/c65c9964b3ef4a997e9fbd617ae599baa51aa101) | [#3534](https://github.com/NVIDIA/Model-Optimizer/pull/3534) | [@jzh26](https://github.com/jzh26) | `example` `infra` `quantization` `tests` `torch` | NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export |
+| 2026-12-10 | [3f8465d3](https://github.com/NVIDIA/Model-Optimizer/commit/3f8465d33a633bc3c253260012a2431df1741050) | [#3556](https://github.com/NVIDIA/Model-Optimizer/pull/3556) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `infra` `quantization` `tests` `torch` | fix(quantization): hand TE attention one Q/K/V layout under KV-cache quant |
+| 2026-12-10 | [b6362e85](https://github.com/NVIDIA/Model-Optimizer/commit/b6362e853541b5ac8b6b576c76302749648eedb5) | [#3799](https://github.com/NVIDIA/Model-Optimizer/pull/3799) | [@aimee-hou](https://github.com/aimee-hou) | `eval` `example` `onnx` `quantization` `windows` | \[NVBug 7221487\] Update torch and transformers versions in Windows exa… |
+| 2026-12-10 | [3183e37d](https://github.com/NVIDIA/Model-Optimizer/commit/3183e37d81874920b73200d48733263a11dbed7c) | [#3701](https://github.com/NVIDIA/Model-Optimizer/pull/3701) | [@meenchen](https://github.com/meenchen) | `infra` `quantization` `tests` `torch` | Calibrate MTP heads that the model forward skips |
 | 2026-12-09 | [65826c08](https://github.com/NVIDIA/Model-Optimizer/commit/65826c0872f7ff70d58b50eafc0fb60f9a07ff2a) | [#3577](https://github.com/NVIDIA/Model-Optimizer/pull/3577) | [@talorabr](https://github.com/talorabr) | `example` `export` `infra` `quantization` `tests` `torch` | \[1/5\] Add native DeepSeek-V4 checkpoint conversion utilities |
 | 2026-12-09 | [4281c4dc](https://github.com/NVIDIA/Model-Optimizer/commit/4281c4dcd4b083d671d6eb7f6b2a247f9097297b) | [#3732](https://github.com/NVIDIA/Model-Optimizer/pull/3732) | [@mxinO](https://github.com/mxinO) | `deploy` `example` `export` `infra` `quantization` `sparsity` `tests` `torch` `vllm` | Simulate the FP8 read of NVFP4 KV caches (fp8_upcast) and make it the NVFP4 KV default |
 | 2026-12-09 | [50735d9f](https://github.com/NVIDIA/Model-Optimizer/commit/50735d9f830702ee6a14a10fb1e7c7fdefa71b2f) | [#3802](https://github.com/NVIDIA/Model-Optimizer/pull/3802) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `quantization` `tests` `torch` | Refuse calibrated quantizer state a Megatron checkpoint wouldn't save |
@@ -462,4 +467,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 456 PRs**
+**Total: 461 PRs**
