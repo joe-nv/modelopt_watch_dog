@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-12",
+    "commit": "9643cc75d726225295cbd737ee28bcffe847f7d7",
+    "pr_number": 3833,
+    "author": "Zhehao-Hu",
+    "title": "specdec skills: no regression gate on streaming runs; report how compared drafters were trained",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "commit": "9af94138608005ac58c46016874d43ccda1e509e",
+    "pr_number": 3708,
+    "author": "h-guo18",
+    "title": "[1/12] SoloSpec: its corpus and length-weighted draws, and launcher utilities",
+    "tags": [
+      "core",
+      "example",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "commit": "4a4b4c6a933accd064079bf719fb8952ca98f83d",
     "pr_number": 3378,

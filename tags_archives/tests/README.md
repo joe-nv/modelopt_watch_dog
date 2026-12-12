@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
 | 2026-12-11 | [4a4b4c6a](https://github.com/NVIDIA/Model-Optimizer/commit/4a4b4c6a933accd064079bf719fb8952ca98f83d) | [#3378](https://github.com/NVIDIA/Model-Optimizer/pull/3378) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` `speculative_decoding` `tests` `torch` | Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino) |
 | 2026-12-11 | [be1bfe5a](https://github.com/NVIDIA/Model-Optimizer/commit/be1bfe5af2643c7746b826b0d705f4cd63c23b66) | [#3825](https://github.com/NVIDIA/Model-Optimizer/pull/3825) | [@Fridah-nv](https://github.com/Fridah-nv) | `infra` `quantization` `tests` `torch` | \[minor\]\[fix\] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89 |
 | 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
@@ -797,4 +798,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 791 PRs**
+**Total: 792 PRs**

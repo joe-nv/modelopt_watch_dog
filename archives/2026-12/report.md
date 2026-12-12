@@ -8,6 +8,8 @@
 
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
+|  | 2026-12-12 | [9643cc75](https://github.com/NVIDIA/Model-Optimizer/commit/9643cc75d726225295cbd737ee28bcffe847f7d7) | [#3833](https://github.com/NVIDIA/Model-Optimizer/pull/3833) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | specdec skills: no regression gate on streaming runs; report how compared drafters were trained |
+|  | 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
 |  | 2026-12-11 | [4a4b4c6a](https://github.com/NVIDIA/Model-Optimizer/commit/4a4b4c6a933accd064079bf719fb8952ca98f83d) | [#3378](https://github.com/NVIDIA/Model-Optimizer/pull/3378) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` `speculative_decoding` `tests` `torch` | Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino) |
 |  | 2026-12-11 | [be1bfe5a](https://github.com/NVIDIA/Model-Optimizer/commit/be1bfe5af2643c7746b826b0d705f4cd63c23b66) | [#3825](https://github.com/NVIDIA/Model-Optimizer/pull/3825) | [@Fridah-nv](https://github.com/Fridah-nv) | `infra` `quantization` `tests` `torch` | \[minor\]\[fix\] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89 |
 |  | 2026-12-11 | [4c44a981](https://github.com/NVIDIA/Model-Optimizer/commit/4c44a98161c0122817c7bda9fe0233f15e29fea3) | [#3503](https://github.com/NVIDIA/Model-Optimizer/pull/3503) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Pin model-card downloads in the evaluation skill and stop pre-trusting pre_cmd |
@@ -85,4 +87,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 75 PRs** | **Highlighted: 13**
+**Total: 77 PRs** | **Highlighted: 13**

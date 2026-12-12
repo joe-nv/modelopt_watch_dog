@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
 | 2026-12-11 | [4a4b4c6a](https://github.com/NVIDIA/Model-Optimizer/commit/4a4b4c6a933accd064079bf719fb8952ca98f83d) | [#3378](https://github.com/NVIDIA/Model-Optimizer/pull/3378) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` `speculative_decoding` `tests` `torch` | Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino) |
 | 2026-12-10 | [989ba297](https://github.com/NVIDIA/Model-Optimizer/commit/989ba297bfaabb181bb9a8ef897bc00fd664d25f) | [#3729](https://github.com/NVIDIA/Model-Optimizer/pull/3729) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Add offline acceptance length evaluation for external drafts |
 | 2026-12-10 | [ee49290b](https://github.com/NVIDIA/Model-Optimizer/commit/ee49290ba29b24f8d3d450dd9eb85f3698b58d35) | [#3800](https://github.com/NVIDIA/Model-Optimizer/pull/3800) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | Suggestion for #3575: move the DSV4 MTP adapter into the model library |
@@ -144,4 +145,4 @@
 | 2026-01-13 | [90fa48ce](https://github.com/NVIDIA/Model-Optimizer/commit/90fa48ce143c280b5429020033d239665039a6b4) | [#774](https://github.com/NVIDIA/Model-Optimizer/pull/774) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `speculative_decoding` `torch` | remove duplicated RMSNorm and use LlamaRMSNorm from transformers |
 
 ---
-**Total: 138 PRs**
+**Total: 139 PRs**
