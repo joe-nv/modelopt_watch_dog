@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
 | 2026-12-10 | [c65c9964](https://github.com/NVIDIA/Model-Optimizer/commit/c65c9964b3ef4a997e9fbd617ae599baa51aa101) | [#3534](https://github.com/NVIDIA/Model-Optimizer/pull/3534) | [@jzh26](https://github.com/jzh26) | `example` `infra` `quantization` `tests` `torch` | NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export |
 | 2026-12-10 | [989ba297](https://github.com/NVIDIA/Model-Optimizer/commit/989ba297bfaabb181bb9a8ef897bc00fd664d25f) | [#3729](https://github.com/NVIDIA/Model-Optimizer/pull/3729) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Add offline acceptance length evaluation for external drafts |
 | 2026-12-10 | [2be754f9](https://github.com/NVIDIA/Model-Optimizer/commit/2be754f91b8ac22d3754f7d2cfb28c1c771d0580) | [#3575](https://github.com/NVIDIA/Model-Optimizer/pull/3575) | [@talorabr](https://github.com/talorabr) | `core` `example` `infra` `speculative_decoding` `tests` `torch` | \[3/5\] Add DeepSeek-V4 native MTP adapter |
@@ -417,4 +418,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 411 PRs**
+**Total: 412 PRs**

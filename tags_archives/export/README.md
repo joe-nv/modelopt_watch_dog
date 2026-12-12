@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
 | 2026-12-10 | [377b40e7](https://github.com/NVIDIA/Model-Optimizer/commit/377b40e7e0052f3e5dc71d5b3cd26bb2ea7bdb65) | [#3803](https://github.com/NVIDIA/Model-Optimizer/pull/3803) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `export` `infra` `tests` `torch` | Warn when exporting MoE experts quantized in more than one format |
 | 2026-12-09 | [471cd836](https://github.com/NVIDIA/Model-Optimizer/commit/471cd83687a4b05a85ce0ebef947f8f61a50ae6d) | [#3736](https://github.com/NVIDIA/Model-Optimizer/pull/3736) | [@hychiang-git](https://github.com/hychiang-git) | `core` `export` `infra` `tests` `torch` | \[3/4\] Share main-model HF export configuration and checks |
 | 2026-12-09 | [65826c08](https://github.com/NVIDIA/Model-Optimizer/commit/65826c0872f7ff70d58b50eafc0fb60f9a07ff2a) | [#3577](https://github.com/NVIDIA/Model-Optimizer/pull/3577) | [@talorabr](https://github.com/talorabr) | `example` `export` `infra` `quantization` `tests` `torch` | \[1/5\] Add native DeepSeek-V4 checkpoint conversion utilities |
@@ -268,4 +269,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 262 PRs**
+**Total: 263 PRs**

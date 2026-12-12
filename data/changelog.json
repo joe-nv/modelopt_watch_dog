@@ -26,6 +26,41 @@
     ]
   },
   {
+    "date": "2026-12-11",
+    "commit": "4c44a98161c0122817c7bda9fe0233f15e29fea3",
+    "pr_number": 3503,
+    "author": "kevalmorabia97",
+    "title": "Pin model-card downloads in the evaluation skill and stop pre-trusting pre_cmd",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "commit": "fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3",
+    "pr_number": 3810,
+    "author": "kevalmorabia97",
+    "title": "Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts",
+    "tags": [
+      "core",
+      "example",
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "commit": "2d4efa1e8a8bbc726079cf5e650813f930b66181",
+    "pr_number": 3826,
+    "author": "Zhehao-Hu",
+    "title": "[launcher] query: drop truncated and empty rows; record enable_thinking; take the server's context limit",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "commit": "356b061dd30b18bba1c6d18463f39821b87ca097",
     "pr_number": 3716,

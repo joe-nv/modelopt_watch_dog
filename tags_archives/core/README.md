@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
 | 2026-12-10 | [2be754f9](https://github.com/NVIDIA/Model-Optimizer/commit/2be754f91b8ac22d3754f7d2cfb28c1c771d0580) | [#3575](https://github.com/NVIDIA/Model-Optimizer/pull/3575) | [@talorabr](https://github.com/talorabr) | `core` `example` `infra` `speculative_decoding` `tests` `torch` | \[3/5\] Add DeepSeek-V4 native MTP adapter |
 | 2026-12-10 | [9fa4c562](https://github.com/NVIDIA/Model-Optimizer/commit/9fa4c5620d10a75c2beebc2037788ebd856ef05b) | [#2895](https://github.com/NVIDIA/Model-Optimizer/pull/2895) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `speculative_decoding` `tests` `torch` | fix: make the VLM pixel cap bind for images, and warn on an empty assistant mask |
 | 2026-12-10 | [3f8465d3](https://github.com/NVIDIA/Model-Optimizer/commit/3f8465d33a633bc3c253260012a2431df1741050) | [#3556](https://github.com/NVIDIA/Model-Optimizer/pull/3556) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `infra` `quantization` `tests` `torch` | fix(quantization): hand TE attention one Q/K/V layout under KV-cache quant |
@@ -297,4 +298,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 291 PRs**
+**Total: 292 PRs**

@@ -6,6 +6,7 @@
 |------|--------|-------|--------|----------|-------------|
 | 2026-12-11 | [4a4b4c6a](https://github.com/NVIDIA/Model-Optimizer/commit/4a4b4c6a933accd064079bf719fb8952ca98f83d) | [#3378](https://github.com/NVIDIA/Model-Optimizer/pull/3378) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` `speculative_decoding` `tests` `torch` | Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino) |
 | 2026-12-11 | [be1bfe5a](https://github.com/NVIDIA/Model-Optimizer/commit/be1bfe5af2643c7746b826b0d705f4cd63c23b66) | [#3825](https://github.com/NVIDIA/Model-Optimizer/pull/3825) | [@Fridah-nv](https://github.com/Fridah-nv) | `infra` `quantization` `tests` `torch` | \[minor\]\[fix\] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89 |
+| 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
 | 2026-12-10 | [356b061d](https://github.com/NVIDIA/Model-Optimizer/commit/356b061dd30b18bba1c6d18463f39821b87ca097) | [#3716](https://github.com/NVIDIA/Model-Optimizer/pull/3716) | [@joe-nv](https://github.com/joe-nv) | `onnx` `tests` | test(onnx): expand unit test coverage for quantization and graph surgery |
 | 2026-12-10 | [c65c9964](https://github.com/NVIDIA/Model-Optimizer/commit/c65c9964b3ef4a997e9fbd617ae599baa51aa101) | [#3534](https://github.com/NVIDIA/Model-Optimizer/pull/3534) | [@jzh26](https://github.com/jzh26) | `example` `infra` `quantization` `tests` `torch` | NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export |
 | 2026-12-10 | [989ba297](https://github.com/NVIDIA/Model-Optimizer/commit/989ba297bfaabb181bb9a8ef897bc00fd664d25f) | [#3729](https://github.com/NVIDIA/Model-Optimizer/pull/3729) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Add offline acceptance length evaluation for external drafts |
@@ -796,4 +797,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 790 PRs**
+**Total: 791 PRs**
