@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-13 | [66422a19](https://github.com/NVIDIA/Model-Optimizer/commit/66422a195996351edbe8a1fdbe63353338b241b2) | [#3620](https://github.com/NVIDIA/Model-Optimizer/pull/3620) | [@talorabr](https://github.com/talorabr) | `example` `infra` `speculative_decoding` `tests` `torch` | \[4/5\] Integrate native MTP boosting into speculative training |
 | 2026-12-12 | [9643cc75](https://github.com/NVIDIA/Model-Optimizer/commit/9643cc75d726225295cbd737ee28bcffe847f7d7) | [#3833](https://github.com/NVIDIA/Model-Optimizer/pull/3833) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | specdec skills: no regression gate on streaming runs; report how compared drafters were trained |
 | 2026-12-11 | [4a4b4c6a](https://github.com/NVIDIA/Model-Optimizer/commit/4a4b4c6a933accd064079bf719fb8952ca98f83d) | [#3378](https://github.com/NVIDIA/Model-Optimizer/pull/3378) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` `speculative_decoding` `tests` `torch` | Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino) |
 | 2026-12-11 | [be1bfe5a](https://github.com/NVIDIA/Model-Optimizer/commit/be1bfe5af2643c7746b826b0d705f4cd63c23b66) | [#3825](https://github.com/NVIDIA/Model-Optimizer/pull/3825) | [@Fridah-nv](https://github.com/Fridah-nv) | `infra` `quantization` `tests` `torch` | \[minor\]\[fix\] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89 |
@@ -925,4 +926,4 @@
 | 2026-01-14 | [43b3cfa0](https://github.com/NVIDIA/Model-Optimizer/commit/43b3cfa0205b2da2f590ec26048473f9c9120168) | [#776](https://github.com/NVIDIA/Model-Optimizer/pull/776) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `example` `infra` `nas` `pruning` `tests` `torch` | Rename compress to puzzletron |
 
 ---
-**Total: 919 PRs**
+**Total: 920 PRs**

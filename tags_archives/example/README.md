@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-13 | [66422a19](https://github.com/NVIDIA/Model-Optimizer/commit/66422a195996351edbe8a1fdbe63353338b241b2) | [#3620](https://github.com/NVIDIA/Model-Optimizer/pull/3620) | [@talorabr](https://github.com/talorabr) | `example` `infra` `speculative_decoding` `tests` `torch` | \[4/5\] Integrate native MTP boosting into speculative training |
 | 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
 | 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
 | 2026-12-10 | [c65c9964](https://github.com/NVIDIA/Model-Optimizer/commit/c65c9964b3ef4a997e9fbd617ae599baa51aa101) | [#3534](https://github.com/NVIDIA/Model-Optimizer/pull/3534) | [@jzh26](https://github.com/jzh26) | `example` `infra` `quantization` `tests` `torch` | NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export |
@@ -419,4 +420,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 413 PRs**
+**Total: 414 PRs**

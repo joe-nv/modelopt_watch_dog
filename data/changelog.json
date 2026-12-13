@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "commit": "66422a195996351edbe8a1fdbe63353338b241b2",
+    "pr_number": 3620,
+    "author": "talorabr",
+    "title": "[4/5] Integrate native MTP boosting into speculative training",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "commit": "9643cc75d726225295cbd737ee28bcffe847f7d7",
     "pr_number": 3833,
