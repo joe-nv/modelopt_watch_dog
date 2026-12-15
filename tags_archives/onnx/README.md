@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-14 | [29d505ac](https://github.com/NVIDIA/Model-Optimizer/commit/29d505acbc7c95d49df1908acd419e04be404107) | [#3860](https://github.com/NVIDIA/Model-Optimizer/pull/3860) | [@sychen52](https://github.com/sychen52) | `export` `onnx` `quantization` `tests` `torch` | Preserve negative zero when packing NVFP4 weights |
 | 2026-12-10 | [356b061d](https://github.com/NVIDIA/Model-Optimizer/commit/356b061dd30b18bba1c6d18463f39821b87ca097) | [#3716](https://github.com/NVIDIA/Model-Optimizer/pull/3716) | [@joe-nv](https://github.com/joe-nv) | `onnx` `tests` | test(onnx): expand unit test coverage for quantization and graph surgery |
 | 2026-12-10 | [b6362e85](https://github.com/NVIDIA/Model-Optimizer/commit/b6362e853541b5ac8b6b576c76302749648eedb5) | [#3799](https://github.com/NVIDIA/Model-Optimizer/pull/3799) | [@aimee-hou](https://github.com/aimee-hou) | `eval` `example` `onnx` `quantization` `windows` | \[NVBug 7221487\] Update torch and transformers versions in Windows exa… |
 | 2026-12-08 | [282db57b](https://github.com/NVIDIA/Model-Optimizer/commit/282db57b281ac19f20117e5bee6a61a426556d1d) | [#3549](https://github.com/NVIDIA/Model-Optimizer/pull/3549) | [@joe-nv](https://github.com/joe-nv) | `infra` `onnx` `quantization` `tests` | fix(onnx): allow CPU PTQ without a CUDA device |
@@ -163,4 +164,4 @@
 | 2026-01-13 | [b4c77c0d](https://github.com/NVIDIA/Model-Optimizer/commit/b4c77c0d9b79a2ffdae554720ab70aa8d428aab5) | [#777](https://github.com/NVIDIA/Model-Optimizer/pull/777) | [@ajrasane](https://github.com/ajrasane) | `onnx` `quantization` | \[NVBUG 5801937\] Disable dq_only by default |
 
 ---
-**Total: 157 PRs**
+**Total: 158 PRs**

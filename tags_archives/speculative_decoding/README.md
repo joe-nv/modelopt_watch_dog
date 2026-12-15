@@ -4,6 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-14 | [6f32ad33](https://github.com/NVIDIA/Model-Optimizer/commit/6f32ad3398f02b547c78606c6a88f433627aaeee) | [#3835](https://github.com/NVIDIA/Model-Optimizer/pull/3835) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[2/12\] SoloSpec: the mode config, the per-model spec section and the LoRA |
+| 2026-12-14 | [4c130937](https://github.com/NVIDIA/Model-Optimizer/commit/4c130937b32259cc3c9b5442a47506d1956d0d6c) | [#3836](https://github.com/NVIDIA/Model-Optimizer/pull/3836) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[3/12\] SoloSpec: the draft pass, and NemotronH's spec and state advance |
+| 2026-12-14 | [ad29af54](https://github.com/NVIDIA/Model-Optimizer/commit/ad29af54820738876157ea7121cb5cf181e3698f) | [#3837](https://github.com/NVIDIA/Model-Optimizer/pull/3837) | [@h-guo18](https://github.com/h-guo18) | `speculative_decoding` `tests` `torch` | \[4/12\] SoloSpec: the objective and the solospec mode |
+| 2026-12-14 | [43c425ae](https://github.com/NVIDIA/Model-Optimizer/commit/43c425ae79224b6dcf05153348a39b84a469fc66) | [#3764](https://github.com/NVIDIA/Model-Optimizer/pull/3764) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Generate responses and the teacher policy in one vLLM pass for external draft training |
+| 2026-12-14 | [4c67b9df](https://github.com/NVIDIA/Model-Optimizer/commit/4c67b9dfbb63d40fac41eef6700e07ac76ab1220) | [#3857](https://github.com/NVIDIA/Model-Optimizer/pull/3857) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `infra` `speculative_decoding` `tests` `torch` | Fix VLM data collator for batches of unequal-length samples |
 | 2026-12-13 | [66422a19](https://github.com/NVIDIA/Model-Optimizer/commit/66422a195996351edbe8a1fdbe63353338b241b2) | [#3620](https://github.com/NVIDIA/Model-Optimizer/pull/3620) | [@talorabr](https://github.com/talorabr) | `example` `infra` `speculative_decoding` `tests` `torch` | \[4/5\] Integrate native MTP boosting into speculative training |
 | 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
 | 2026-12-11 | [4a4b4c6a](https://github.com/NVIDIA/Model-Optimizer/commit/4a4b4c6a933accd064079bf719fb8952ca98f83d) | [#3378](https://github.com/NVIDIA/Model-Optimizer/pull/3378) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` `speculative_decoding` `tests` `torch` | Fix dflash_freeze_base_model=False never training the base (DFlash, DSpark, Domino) |
@@ -146,4 +151,4 @@
 | 2026-01-13 | [90fa48ce](https://github.com/NVIDIA/Model-Optimizer/commit/90fa48ce143c280b5429020033d239665039a6b4) | [#774](https://github.com/NVIDIA/Model-Optimizer/pull/774) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `speculative_decoding` `torch` | remove duplicated RMSNorm and use LlamaRMSNorm from transformers |
 
 ---
-**Total: 140 PRs**
+**Total: 145 PRs**

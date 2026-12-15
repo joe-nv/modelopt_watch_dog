@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-14 | [1069db83](https://github.com/NVIDIA/Model-Optimizer/commit/1069db83bf52cdfbe73ae0d84c6b7f8a0312c33f) | [#3809](https://github.com/NVIDIA/Model-Optimizer/pull/3809) | [@Fridah-nv](https://github.com/Fridah-nv) | `export` `infra` `quantization` `tests` `torch` | Export PRQ weights to unified HF checkpoints |
+| 2026-12-14 | [29d505ac](https://github.com/NVIDIA/Model-Optimizer/commit/29d505acbc7c95d49df1908acd419e04be404107) | [#3860](https://github.com/NVIDIA/Model-Optimizer/pull/3860) | [@sychen52](https://github.com/sychen52) | `export` `onnx` `quantization` `tests` `torch` | Preserve negative zero when packing NVFP4 weights |
 | 2026-12-11 | [be1bfe5a](https://github.com/NVIDIA/Model-Optimizer/commit/be1bfe5af2643c7746b826b0d705f4cd63c23b66) | [#3825](https://github.com/NVIDIA/Model-Optimizer/pull/3825) | [@Fridah-nv](https://github.com/Fridah-nv) | `infra` `quantization` `tests` `torch` | \[minor\]\[fix\] Round FP8 E4M3 casts in Triton kernels to nearest on sm_89 |
 | 2026-12-10 | [c65c9964](https://github.com/NVIDIA/Model-Optimizer/commit/c65c9964b3ef4a997e9fbd617ae599baa51aa101) | [#3534](https://github.com/NVIDIA/Model-Optimizer/pull/3534) | [@jzh26](https://github.com/jzh26) | `example` `infra` `quantization` `tests` `torch` | NVBug 7137329: Save the tokenizer to the llm_qat QLoRA base_model export |
 | 2026-12-10 | [3f8465d3](https://github.com/NVIDIA/Model-Optimizer/commit/3f8465d33a633bc3c253260012a2431df1741050) | [#3556](https://github.com/NVIDIA/Model-Optimizer/pull/3556) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `infra` `quantization` `tests` `torch` | fix(quantization): hand TE attention one Q/K/V layout under KV-cache quant |
@@ -467,4 +469,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 461 PRs**
+**Total: 463 PRs**

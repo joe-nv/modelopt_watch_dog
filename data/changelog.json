@@ -1,5 +1,169 @@
 [
   {
+    "date": "2026-12-15",
+    "commit": "5f1ded04b97a3e58c58f851c5f09524373a5f971",
+    "pr_number": 3858,
+    "author": "meenchen",
+    "title": "Run the MTP calibration forward on an FSDP2 model",
+    "tags": [
+      "infra",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "commit": "a50f34a9678905f4a6ac3efac1f8be72d6b1bf77",
+    "pr_number": 2862,
+    "author": "hp-l33",
+    "title": "Add Sol-Attn sparse attention method for diffusion models",
+    "tags": [
+      "diffusers",
+      "example",
+      "infra",
+      "sparsity",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "commit": "67f32919714f8861aef00c0fff25b010be9bbe48",
+    "pr_number": 3853,
+    "author": "yingguo-trt",
+    "title": "Add deployment test cases for Nemotron-3.5-Lightning and Qwen3.8 NVFP4 checkpoints",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "478cd12cad8f313736a67405ff7336b0f2ea9348",
+    "pr_number": 3295,
+    "author": "yingguo-trt",
+    "title": "[OMNIML-6281] Deploy-test DeepSeek-V4.1-Flash-1017 and V4-Pro-0813 NVFP4 on vLLM and SGLang",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "6f32ad3398f02b547c78606c6a88f433627aaeee",
+    "pr_number": 3835,
+    "author": "h-guo18",
+    "title": "[2/12] SoloSpec: the mode config, the per-model spec section and the LoRA",
+    "tags": [
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "4c130937b32259cc3c9b5442a47506d1956d0d6c",
+    "pr_number": 3836,
+    "author": "h-guo18",
+    "title": "[3/12] SoloSpec: the draft pass, and NemotronH's spec and state advance",
+    "tags": [
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "fb3b3f26082a6a1e1b448bb31e2dec574d137e10",
+    "pr_number": 3855,
+    "author": "github-actions[bot]",
+    "title": "[chore]: weekly bump of uv.lock on main (2026-12-14)",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "ad29af54820738876157ea7121cb5cf181e3698f",
+    "pr_number": 3837,
+    "author": "h-guo18",
+    "title": "[4/12] SoloSpec: the objective and the solospec mode",
+    "tags": [
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "43c425ae79224b6dcf05153348a39b84a469fc66",
+    "pr_number": 3764,
+    "author": "phicksy",
+    "title": "Generate responses and the teacher policy in one vLLM pass for external draft training",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "4c67b9dfbb63d40fac41eef6700e07ac76ab1220",
+    "pr_number": 3857,
+    "author": "yeyu-nvidia",
+    "title": "Fix VLM data collator for batches of unequal-length samples",
+    "tags": [
+      "core",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "1069db83bf52cdfbe73ae0d84c6b7f8a0312c33f",
+    "pr_number": 3809,
+    "author": "Fridah-nv",
+    "title": "Export PRQ weights to unified HF checkpoints",
+    "tags": [
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "e64b98bf6b3a352078a5593959914681f0ef1d10",
+    "pr_number": 3856,
+    "author": "younes-hourri",
+    "title": "Fix per-stage recompute hook crash on KD-converted VLMs",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "commit": "29d505acbc7c95d49df1908acd419e04be404107",
+    "pr_number": 3860,
+    "author": "sychen52",
+    "title": "Preserve negative zero when packing NVFP4 weights",
+    "tags": [
+      "export",
+      "onnx",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "commit": "66422a195996351edbe8a1fdbe63353338b241b2",
     "pr_number": 3620,

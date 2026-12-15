@@ -4,6 +4,9 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-15 | [a50f34a9](https://github.com/NVIDIA/Model-Optimizer/commit/a50f34a9678905f4a6ac3efac1f8be72d6b1bf77) | [#2862](https://github.com/NVIDIA/Model-Optimizer/pull/2862) | [@hp-l33](https://github.com/hp-l33) | `diffusers` `example` `infra` `sparsity` `tests` `torch` | Add Sol-Attn sparse attention method for diffusion models |
+| 2026-12-14 | [43c425ae](https://github.com/NVIDIA/Model-Optimizer/commit/43c425ae79224b6dcf05153348a39b84a469fc66) | [#3764](https://github.com/NVIDIA/Model-Optimizer/pull/3764) | [@phicksy](https://github.com/phicksy) | `example` `infra` `speculative_decoding` `tests` `torch` | Generate responses and the teacher policy in one vLLM pass for external draft training |
+| 2026-12-14 | [e64b98bf](https://github.com/NVIDIA/Model-Optimizer/commit/e64b98bf6b3a352078a5593959914681f0ef1d10) | [#3856](https://github.com/NVIDIA/Model-Optimizer/pull/3856) | [@younes-hourri](https://github.com/younes-hourri) | `core` `example` `infra` `tests` `torch` | Fix per-stage recompute hook crash on KD-converted VLMs |
 | 2026-12-13 | [66422a19](https://github.com/NVIDIA/Model-Optimizer/commit/66422a195996351edbe8a1fdbe63353338b241b2) | [#3620](https://github.com/NVIDIA/Model-Optimizer/pull/3620) | [@talorabr](https://github.com/talorabr) | `example` `infra` `speculative_decoding` `tests` `torch` | \[4/5\] Integrate native MTP boosting into speculative training |
 | 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
 | 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
@@ -420,4 +423,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 414 PRs**
+**Total: 417 PRs**
