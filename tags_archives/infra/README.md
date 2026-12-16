@@ -4,6 +4,10 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-16 | [966971a9](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | [#3181](https://github.com/NVIDIA/Model-Optimizer/pull/3181) | [@mgohil-png](https://github.com/mgohil-png) | `infra` `onnx` `tests` | \[1/12\] Replace legacy DLA helpers with an IR foundation |
+| 2026-12-16 | [8cff1f6f](https://github.com/NVIDIA/Model-Optimizer/commit/8cff1f6ffe517d0cc551871fdcbee8d46cc713f1) | [#3726](https://github.com/NVIDIA/Model-Optimizer/pull/3726) | [@hychiang-git](https://github.com/hychiang-git) | `docs` `infra` | docs: Add DeepSeek-V4-Flash IQ2_XXS PTQ and QAD announcement |
+| 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
+| 2026-12-16 | [b589c8f6](https://github.com/NVIDIA/Model-Optimizer/commit/b589c8f687431b2600e1cfbcada1498a82d15487) | [#3862](https://github.com/NVIDIA/Model-Optimizer/pull/3862) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | specdec skills: read task logs where the launcher writes them |
 | 2026-12-15 | [5f1ded04](https://github.com/NVIDIA/Model-Optimizer/commit/5f1ded04b97a3e58c58f851c5f09524373a5f971) | [#3858](https://github.com/NVIDIA/Model-Optimizer/pull/3858) | [@meenchen](https://github.com/meenchen) | `infra` `tests` | Run the MTP calibration forward on an FSDP2 model |
 | 2026-12-15 | [a50f34a9](https://github.com/NVIDIA/Model-Optimizer/commit/a50f34a9678905f4a6ac3efac1f8be72d6b1bf77) | [#2862](https://github.com/NVIDIA/Model-Optimizer/pull/2862) | [@hp-l33](https://github.com/hp-l33) | `diffusers` `example` `infra` `sparsity` `tests` `torch` | Add Sol-Attn sparse attention method for diffusion models |
 | 2026-12-14 | [6f32ad33](https://github.com/NVIDIA/Model-Optimizer/commit/6f32ad3398f02b547c78606c6a88f433627aaeee) | [#3835](https://github.com/NVIDIA/Model-Optimizer/pull/3835) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[2/12\] SoloSpec: the mode config, the per-model spec section and the LoRA |
@@ -935,4 +939,4 @@
 | 2026-01-14 | [43b3cfa0](https://github.com/NVIDIA/Model-Optimizer/commit/43b3cfa0205b2da2f590ec26048473f9c9120168) | [#776](https://github.com/NVIDIA/Model-Optimizer/pull/776) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `example` `infra` `nas` `pruning` `tests` `torch` | Rename compress to puzzletron |
 
 ---
-**Total: 929 PRs**
+**Total: 933 PRs**

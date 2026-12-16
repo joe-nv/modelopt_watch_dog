@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-16 | [040c7ec5](https://github.com/NVIDIA/Model-Optimizer/commit/040c7ec5460e09a37b462310bd73c82b0a816310) | [#3877](https://github.com/NVIDIA/Model-Optimizer/pull/3877) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `core` `example` `torch` | \[OMNIML-6479\] Fix evaluation guide links in the KTO tutorial |
+| 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
 | 2026-12-15 | [a50f34a9](https://github.com/NVIDIA/Model-Optimizer/commit/a50f34a9678905f4a6ac3efac1f8be72d6b1bf77) | [#2862](https://github.com/NVIDIA/Model-Optimizer/pull/2862) | [@hp-l33](https://github.com/hp-l33) | `diffusers` `example` `infra` `sparsity` `tests` `torch` | Add Sol-Attn sparse attention method for diffusion models |
 | 2026-12-14 | [6f32ad33](https://github.com/NVIDIA/Model-Optimizer/commit/6f32ad3398f02b547c78606c6a88f433627aaeee) | [#3835](https://github.com/NVIDIA/Model-Optimizer/pull/3835) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[2/12\] SoloSpec: the mode config, the per-model spec section and the LoRA |
 | 2026-12-14 | [4c130937](https://github.com/NVIDIA/Model-Optimizer/commit/4c130937b32259cc3c9b5442a47506d1956d0d6c) | [#3836](https://github.com/NVIDIA/Model-Optimizer/pull/3836) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[3/12\] SoloSpec: the draft pass, and NemotronH's spec and state advance |
@@ -815,4 +817,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 809 PRs**
+**Total: 811 PRs**

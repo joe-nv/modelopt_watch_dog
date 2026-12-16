@@ -8,6 +8,11 @@
 
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
+| 🟠 | **2026-12-16** | **[966971a9](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e)** | **[#3181](https://github.com/NVIDIA/Model-Optimizer/pull/3181)** | **[@mgohil-png](https://github.com/mgohil-png)** | `infra` `onnx` `tests` | **\[1/12\] Replace legacy DLA helpers with an IR foundation** |
+|  | 2026-12-16 | [8cff1f6f](https://github.com/NVIDIA/Model-Optimizer/commit/8cff1f6ffe517d0cc551871fdcbee8d46cc713f1) | [#3726](https://github.com/NVIDIA/Model-Optimizer/pull/3726) | [@hychiang-git](https://github.com/hychiang-git) | `docs` `infra` | docs: Add DeepSeek-V4-Flash IQ2_XXS PTQ and QAD announcement |
+|  | 2026-12-16 | [040c7ec5](https://github.com/NVIDIA/Model-Optimizer/commit/040c7ec5460e09a37b462310bd73c82b0a816310) | [#3877](https://github.com/NVIDIA/Model-Optimizer/pull/3877) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `core` `example` `torch` | \[OMNIML-6479\] Fix evaluation guide links in the KTO tutorial |
+|  | 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
+|  | 2026-12-16 | [b589c8f6](https://github.com/NVIDIA/Model-Optimizer/commit/b589c8f687431b2600e1cfbcada1498a82d15487) | [#3862](https://github.com/NVIDIA/Model-Optimizer/pull/3862) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | specdec skills: read task logs where the launcher writes them |
 |  | 2026-12-15 | [5f1ded04](https://github.com/NVIDIA/Model-Optimizer/commit/5f1ded04b97a3e58c58f851c5f09524373a5f971) | [#3858](https://github.com/NVIDIA/Model-Optimizer/pull/3858) | [@meenchen](https://github.com/meenchen) | `infra` `tests` | Run the MTP calibration forward on an FSDP2 model |
 |  | 2026-12-15 | [a50f34a9](https://github.com/NVIDIA/Model-Optimizer/commit/a50f34a9678905f4a6ac3efac1f8be72d6b1bf77) | [#2862](https://github.com/NVIDIA/Model-Optimizer/pull/2862) | [@hp-l33](https://github.com/hp-l33) | `diffusers` `example` `infra` `sparsity` `tests` `torch` | Add Sol-Attn sparse attention method for diffusion models |
 |  | 2026-12-15 | [67f32919](https://github.com/NVIDIA/Model-Optimizer/commit/67f32919714f8861aef00c0fff25b010be9bbe48) | [#3853](https://github.com/NVIDIA/Model-Optimizer/pull/3853) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add deployment test cases for Nemotron-3.5-Lightning and Qwen3.8 NVFP4 checkpoints |
@@ -101,4 +106,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 91 PRs** | **Highlighted: 14**
+**Total: 96 PRs** | **Highlighted: 15**

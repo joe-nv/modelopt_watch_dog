@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-16",
+    "commit": "966971a9bbd18b5b0112f2d4c838bb4c508adb0e",
+    "pr_number": 3181,
+    "author": "mgohil-png",
+    "title": "[1/12] Replace legacy DLA helpers with an IR foundation",
+    "tags": [
+      "infra",
+      "onnx",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "8cff1f6ffe517d0cc551871fdcbee8d46cc713f1",
+    "pr_number": 3726,
+    "author": "hychiang-git",
+    "title": "docs: Add DeepSeek-V4-Flash IQ2_XXS PTQ and QAD announcement",
+    "tags": [
+      "docs",
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "040c7ec5460e09a37b462310bd73c82b0a816310",
+    "pr_number": 3877,
+    "author": "danielkorzekwa",
+    "title": "[OMNIML-6479] Fix evaluation guide links in the KTO tutorial",
+    "tags": [
+      "core",
+      "example",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "16cedfb04270a45f5464b541122d52107d68b3c6",
+    "pr_number": 3867,
+    "author": "sychen52",
+    "title": "Preserve Megatron-Bridge MoE defaults and restore saved expert layouts",
+    "tags": [
+      "core",
+      "example",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "b589c8f687431b2600e1cfbcada1498a82d15487",
+    "pr_number": 3862,
+    "author": "Zhehao-Hu",
+    "title": "specdec skills: read task logs where the launcher writes them",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "commit": "5f1ded04b97a3e58c58f851c5f09524373a5f971",
     "pr_number": 3858,
