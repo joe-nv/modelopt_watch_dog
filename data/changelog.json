@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-17",
+    "commit": "8920cd47c9043065243afd483babe03ad1d85687",
+    "pr_number": 3888,
+    "author": "juhi10071998",
+    "title": "[3/5] Evaluation guidance for NeMo Gym only: interpret and verify, run steps in a reference",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "commit": "526888d00039e047539f3a42c719264de798f18b",
+    "pr_number": 3900,
+    "author": "yingguo-trt",
+    "title": "[Test] Increase default timeout for Hugging Face deployment tests",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "commit": "06c3449b99fe92af38e754d7b1b98e7cc734ae80",
+    "pr_number": 3892,
+    "author": "yingguo-trt",
+    "title": "Add NVFP4 deployment cases for Muse-Glimmer-30B, Mistral-Medium-3.5-128B, and Dory1.0-4B",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "commit": "85ded84cf1ee9d1f870750c379aa3cd2de95ff74",
+    "pr_number": 3899,
+    "author": "yingguo-trt",
+    "title": "Add NVFP4 deployment cases for DeepSeek-V4/V4.1, Qwen3.5/3.6, MiniMax-M2.7, and Kimi-K2.7-Code",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "commit": "966971a9bbd18b5b0112f2d4c838bb4c508adb0e",
     "pr_number": 3181,
@@ -56,6 +96,81 @@
     "title": "specdec skills: read task logs where the launcher writes them",
     "tags": [
       "infra"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "47477de9d26c2866bfc330b79e7b735c8ba52684",
+    "pr_number": 3832,
+    "author": "Zhehao-Hu",
+    "title": "specdec_bench: DFlash --block_size on vLLM is the block size minus 1",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "7e23b9d60cad74e77215c1e826bd1eb9c9f3aae0",
+    "pr_number": 3288,
+    "author": "ajrasane",
+    "title": "[2/3] [OMNIML-6340] Add quantize_iq_gsq and GPTQ capture",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "1226ccc46574c8bf5c2b5f34c175079ab07ab36e",
+    "pr_number": 3879,
+    "author": "cjluo-nv",
+    "title": "Add opt-in GPU-efficient mode for agentic evals to the evaluation skill",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "7446eac6630ef59f666d2d2d6bd4d55102e10aa8",
+    "pr_number": 3413,
+    "author": "yueshen2016",
+    "title": "Add optional chunked KL and preserve distillation logits",
+    "tags": [
+      "core",
+      "distillation",
+      "example",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "c8f8998be800b7a9a3e52b11db3ef63b43c807bf",
+    "pr_number": 3898,
+    "author": "hychiang-git",
+    "title": "docs: add DSV4 IQ2_XXS blog to Latest News",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "commit": "1f8b1abc0a93c69d31bfd80be359c32276d2b269",
+    "pr_number": 3897,
+    "author": "sychen52",
+    "title": "Batch NVFP4 weight fake quantization in Transformer Engine GroupedLinear",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
     ]
   },
   {

@@ -6,6 +6,8 @@
 |------|--------|-------|--------|----------|-------------|
 | 2026-12-16 | [040c7ec5](https://github.com/NVIDIA/Model-Optimizer/commit/040c7ec5460e09a37b462310bd73c82b0a816310) | [#3877](https://github.com/NVIDIA/Model-Optimizer/pull/3877) | [@danielkorzekwa](https://github.com/danielkorzekwa) | `core` `example` `torch` | \[OMNIML-6479\] Fix evaluation guide links in the KTO tutorial |
 | 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
+| 2026-12-16 | [7446eac6](https://github.com/NVIDIA/Model-Optimizer/commit/7446eac6630ef59f666d2d2d6bd4d55102e10aa8) | [#3413](https://github.com/NVIDIA/Model-Optimizer/pull/3413) | [@yueshen2016](https://github.com/yueshen2016) | `core` `distillation` `example` `infra` `tests` `torch` | Add optional chunked KL and preserve distillation logits |
+| 2026-12-16 | [1f8b1abc](https://github.com/NVIDIA/Model-Optimizer/commit/1f8b1abc0a93c69d31bfd80be359c32276d2b269) | [#3897](https://github.com/NVIDIA/Model-Optimizer/pull/3897) | [@sychen52](https://github.com/sychen52) | `core` `infra` `quantization` `tests` `torch` | Batch NVFP4 weight fake quantization in Transformer Engine GroupedLinear |
 | 2026-12-14 | [4c67b9df](https://github.com/NVIDIA/Model-Optimizer/commit/4c67b9dfbb63d40fac41eef6700e07ac76ab1220) | [#3857](https://github.com/NVIDIA/Model-Optimizer/pull/3857) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `core` `infra` `speculative_decoding` `tests` `torch` | Fix VLM data collator for batches of unequal-length samples |
 | 2026-12-14 | [e64b98bf](https://github.com/NVIDIA/Model-Optimizer/commit/e64b98bf6b3a352078a5593959914681f0ef1d10) | [#3856](https://github.com/NVIDIA/Model-Optimizer/pull/3856) | [@younes-hourri](https://github.com/younes-hourri) | `core` `example` `infra` `tests` `torch` | Fix per-stage recompute hook crash on KD-converted VLMs |
 | 2026-12-12 | [9af94138](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | [#3708](https://github.com/NVIDIA/Model-Optimizer/pull/3708) | [@h-guo18](https://github.com/h-guo18) | `core` `example` `speculative_decoding` `tests` `torch` | \[1/12\] SoloSpec: its corpus and length-weighted draws, and launcher utilities |
@@ -303,4 +305,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 297 PRs**
+**Total: 299 PRs**

@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-16 | [47477de9](https://github.com/NVIDIA/Model-Optimizer/commit/47477de9d26c2866bfc330b79e7b735c8ba52684) | [#3832](https://github.com/NVIDIA/Model-Optimizer/pull/3832) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `example` `infra` `speculative_decoding` `torch` | specdec_bench: DFlash --block_size on vLLM is the block size minus 1 |
 | 2026-12-14 | [6f32ad33](https://github.com/NVIDIA/Model-Optimizer/commit/6f32ad3398f02b547c78606c6a88f433627aaeee) | [#3835](https://github.com/NVIDIA/Model-Optimizer/pull/3835) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[2/12\] SoloSpec: the mode config, the per-model spec section and the LoRA |
 | 2026-12-14 | [4c130937](https://github.com/NVIDIA/Model-Optimizer/commit/4c130937b32259cc3c9b5442a47506d1956d0d6c) | [#3836](https://github.com/NVIDIA/Model-Optimizer/pull/3836) | [@h-guo18](https://github.com/h-guo18) | `infra` `speculative_decoding` `tests` `torch` | \[3/12\] SoloSpec: the draft pass, and NemotronH's spec and state advance |
 | 2026-12-14 | [ad29af54](https://github.com/NVIDIA/Model-Optimizer/commit/ad29af54820738876157ea7121cb5cf181e3698f) | [#3837](https://github.com/NVIDIA/Model-Optimizer/pull/3837) | [@h-guo18](https://github.com/h-guo18) | `speculative_decoding` `tests` `torch` | \[4/12\] SoloSpec: the objective and the solospec mode |
@@ -151,4 +152,4 @@
 | 2026-01-13 | [90fa48ce](https://github.com/NVIDIA/Model-Optimizer/commit/90fa48ce143c280b5429020033d239665039a6b4) | [#774](https://github.com/NVIDIA/Model-Optimizer/pull/774) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `speculative_decoding` `torch` | remove duplicated RMSNorm and use LlamaRMSNorm from transformers |
 
 ---
-**Total: 145 PRs**
+**Total: 146 PRs**

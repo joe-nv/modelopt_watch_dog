@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-16 | [7446eac6](https://github.com/NVIDIA/Model-Optimizer/commit/7446eac6630ef59f666d2d2d6bd4d55102e10aa8) | [#3413](https://github.com/NVIDIA/Model-Optimizer/pull/3413) | [@yueshen2016](https://github.com/yueshen2016) | `core` `distillation` `example` `infra` `tests` `torch` | Add optional chunked KL and preserve distillation logits |
 | 2026-12-04 | [d666be6a](https://github.com/NVIDIA/Model-Optimizer/commit/d666be6a2c8f35715a0ce534b92bd3b32d09479c) | [#3456](https://github.com/NVIDIA/Model-Optimizer/pull/3456) | [@Separius](https://github.com/Separius) | `core` `distillation` `infra` `quantization` `tests` `torch` | \[4/19\] \[OMNIML-5967\] Add streaming IQ Bypass with Lion defaults |
 | 2026-11-17 | [6c4a3953](https://github.com/NVIDIA/Model-Optimizer/commit/6c4a3953f5befc2b15ff8503cd711006dcb27aef) | [#3257](https://github.com/NVIDIA/Model-Optimizer/pull/3257) | [@grzegorz-k-karch](https://github.com/grzegorz-k-karch) | `core` `distillation` `example` `quantization` `tests` `torch` | Fix example CLI help and QAT dependency installation |
 | 2026-11-10 | [bcb847d6](https://github.com/NVIDIA/Model-Optimizer/commit/bcb847d6857374781af15d0a240a11eb3bb0b155) | [#3203](https://github.com/NVIDIA/Model-Optimizer/pull/3203) | [@sychen52](https://github.com/sychen52) | `core` `distillation` `example` `infra` `tests` `torch` | Add skip_frozen_mtp to skip a frozen MTP head in Megatron distillation training |
@@ -42,4 +43,4 @@
 | 2026-01-13 | [b813ab54](https://github.com/NVIDIA/Model-Optimizer/commit/b813ab548b97db9c0780459f1fe743bb88031d99) | [#747](https://github.com/NVIDIA/Model-Optimizer/pull/747) | [@AAnoosheh](https://github.com/AAnoosheh) | `distillation` `tests` `torch` | Top-K KL Divergence loss |
 
 ---
-**Total: 36 PRs**
+**Total: 37 PRs**

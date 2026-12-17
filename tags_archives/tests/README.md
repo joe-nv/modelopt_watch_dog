@@ -4,8 +4,14 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-17 | [526888d0](https://github.com/NVIDIA/Model-Optimizer/commit/526888d00039e047539f3a42c719264de798f18b) | [#3900](https://github.com/NVIDIA/Model-Optimizer/pull/3900) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | \[Test\] Increase default timeout for Hugging Face deployment tests |
+| 2026-12-17 | [06c3449b](https://github.com/NVIDIA/Model-Optimizer/commit/06c3449b99fe92af38e754d7b1b98e7cc734ae80) | [#3892](https://github.com/NVIDIA/Model-Optimizer/pull/3892) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deployment cases for Muse-Glimmer-30B, Mistral-Medium-3.5-128B, and Dory1.0-4B |
+| 2026-12-17 | [85ded84c](https://github.com/NVIDIA/Model-Optimizer/commit/85ded84cf1ee9d1f870750c379aa3cd2de95ff74) | [#3899](https://github.com/NVIDIA/Model-Optimizer/pull/3899) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deployment cases for DeepSeek-V4/V4.1, Qwen3.5/3.6, MiniMax-M2.7, and Kimi-K2.7-Code |
 | 2026-12-16 | [966971a9](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | [#3181](https://github.com/NVIDIA/Model-Optimizer/pull/3181) | [@mgohil-png](https://github.com/mgohil-png) | `infra` `onnx` `tests` | \[1/12\] Replace legacy DLA helpers with an IR foundation |
 | 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
+| 2026-12-16 | [7e23b9d6](https://github.com/NVIDIA/Model-Optimizer/commit/7e23b9d60cad74e77215c1e826bd1eb9c9f3aae0) | [#3288](https://github.com/NVIDIA/Model-Optimizer/pull/3288) | [@ajrasane](https://github.com/ajrasane) | `infra` `quantization` `tests` `torch` | \[2/3\] \[OMNIML-6340\] Add quantize_iq_gsq and GPTQ capture |
+| 2026-12-16 | [7446eac6](https://github.com/NVIDIA/Model-Optimizer/commit/7446eac6630ef59f666d2d2d6bd4d55102e10aa8) | [#3413](https://github.com/NVIDIA/Model-Optimizer/pull/3413) | [@yueshen2016](https://github.com/yueshen2016) | `core` `distillation` `example` `infra` `tests` `torch` | Add optional chunked KL and preserve distillation logits |
+| 2026-12-16 | [1f8b1abc](https://github.com/NVIDIA/Model-Optimizer/commit/1f8b1abc0a93c69d31bfd80be359c32276d2b269) | [#3897](https://github.com/NVIDIA/Model-Optimizer/pull/3897) | [@sychen52](https://github.com/sychen52) | `core` `infra` `quantization` `tests` `torch` | Batch NVFP4 weight fake quantization in Transformer Engine GroupedLinear |
 | 2026-12-15 | [5f1ded04](https://github.com/NVIDIA/Model-Optimizer/commit/5f1ded04b97a3e58c58f851c5f09524373a5f971) | [#3858](https://github.com/NVIDIA/Model-Optimizer/pull/3858) | [@meenchen](https://github.com/meenchen) | `infra` `tests` | Run the MTP calibration forward on an FSDP2 model |
 | 2026-12-15 | [a50f34a9](https://github.com/NVIDIA/Model-Optimizer/commit/a50f34a9678905f4a6ac3efac1f8be72d6b1bf77) | [#2862](https://github.com/NVIDIA/Model-Optimizer/pull/2862) | [@hp-l33](https://github.com/hp-l33) | `diffusers` `example` `infra` `sparsity` `tests` `torch` | Add Sol-Attn sparse attention method for diffusion models |
 | 2026-12-15 | [67f32919](https://github.com/NVIDIA/Model-Optimizer/commit/67f32919714f8861aef00c0fff25b010be9bbe48) | [#3853](https://github.com/NVIDIA/Model-Optimizer/pull/3853) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add deployment test cases for Nemotron-3.5-Lightning and Qwen3.8 NVFP4 checkpoints |
@@ -813,4 +819,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 807 PRs**
+**Total: 813 PRs**
