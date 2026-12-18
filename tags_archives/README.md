@@ -11,19 +11,19 @@ Click a tag to see its full history.
 | [`distillation`](distillation/) | knowledge distillation, teacher-student training | 37 |
 | [`docs`](docs/) | documentation, guides, API reference | 99 |
 | [`eval`](eval/) | model evaluation, benchmarking, accuracy metrics | 102 |
-| [`example`](example/) | example scripts and notebooks | 421 |
+| [`example`](example/) | example scripts and notebooks | 422 |
 | [`experimental`](experimental/) | experimental features, research prototypes | 9 |
 | [`export`](export/) | model export, torch-to-ONNX conversion | 265 |
-| [`infra`](infra/) | CI/CD, build system, GitHub/GitLab config, packaging | 940 |
+| [`infra`](infra/) | CI/CD, build system, GitHub/GitLab config, packaging | 946 |
 | [`nas`](nas/) | neural architecture search, hyperparameter optimization | 25 |
 | [`onnx`](onnx/) | modelopt.onnx - ONNX graph optimization, autocast, ONNX-specific quantization | 159 |
 | [`peft`](peft/) | parameter-efficient fine-tuning, LoRA, adapters | 2 |
 | [`pruning`](pruning/) | model pruning, structured and unstructured | 41 |
-| [`quantization`](quantization/) | post-training quantization (PTQ), QAT, QAD, calibration, quantized layers | 465 |
+| [`quantization`](quantization/) | post-training quantization (PTQ), QAT, QAD, calibration, quantized layers | 466 |
 | [`sparsity`](sparsity/) | weight sparsity, attention sparsity | 60 |
-| [`speculative_decoding`](speculative_decoding/) | speculative decoding, Eagle, Medusa, draft models | 146 |
-| [`tests`](tests/) | test infrastructure, test utilities | 813 |
-| [`torch`](torch/) | modelopt.torch - PyTorch optimization core library | 815 |
+| [`speculative_decoding`](speculative_decoding/) | speculative decoding, Eagle, Medusa, draft models | 147 |
+| [`tests`](tests/) | test infrastructure, test utilities | 816 |
+| [`torch`](torch/) | modelopt.torch - PyTorch optimization core library | 817 |
 | [`vllm`](vllm/) | vLLM serving and integration | 40 |
 | [`vlm`](vlm/) | vision-language model optimization | 6 |
 | [`windows`](windows/) | Windows platform-specific code and examples | 29 |

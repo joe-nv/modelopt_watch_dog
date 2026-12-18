@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
 | 2026-12-16 | [7e23b9d6](https://github.com/NVIDIA/Model-Optimizer/commit/7e23b9d60cad74e77215c1e826bd1eb9c9f3aae0) | [#3288](https://github.com/NVIDIA/Model-Optimizer/pull/3288) | [@ajrasane](https://github.com/ajrasane) | `infra` `quantization` `tests` `torch` | \[2/3\] \[OMNIML-6340\] Add quantize_iq_gsq and GPTQ capture |
 | 2026-12-16 | [1f8b1abc](https://github.com/NVIDIA/Model-Optimizer/commit/1f8b1abc0a93c69d31bfd80be359c32276d2b269) | [#3897](https://github.com/NVIDIA/Model-Optimizer/pull/3897) | [@sychen52](https://github.com/sychen52) | `core` `infra` `quantization` `tests` `torch` | Batch NVFP4 weight fake quantization in Transformer Engine GroupedLinear |
 | 2026-12-14 | [1069db83](https://github.com/NVIDIA/Model-Optimizer/commit/1069db83bf52cdfbe73ae0d84c6b7f8a0312c33f) | [#3809](https://github.com/NVIDIA/Model-Optimizer/pull/3809) | [@Fridah-nv](https://github.com/Fridah-nv) | `export` `infra` `quantization` `tests` `torch` | Export PRQ weights to unified HF checkpoints |
@@ -471,4 +472,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 465 PRs**
+**Total: 466 PRs**

@@ -4,7 +4,13 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
+| 2026-12-18 | [639f0cba](https://github.com/NVIDIA/Model-Optimizer/commit/639f0cba7fb0e60f7815e6b974552bbb4e1fedb7) | [#3908](https://github.com/NVIDIA/Model-Optimizer/pull/3908) | [@yingguo-trt](https://github.com/yingguo-trt) | `infra` `tests` | Use canonical LICENSE_HEADER in existing deploy_cases YAML files |
+| 2026-12-18 | [a74d041b](https://github.com/NVIDIA/Model-Optimizer/commit/a74d041ba116f6a0c824a37108e6abcd5e59fd0f) | [#3923](https://github.com/NVIDIA/Model-Optimizer/pull/3923) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Remove PGP key line from SECURITY.md |
 | 2026-12-17 | [8920cd47](https://github.com/NVIDIA/Model-Optimizer/commit/8920cd47c9043065243afd483babe03ad1d85687) | [#3888](https://github.com/NVIDIA/Model-Optimizer/pull/3888) | [@juhi10071998](https://github.com/juhi10071998) | `infra` | \[3/5\] Evaluation guidance for NeMo Gym only: interpret and verify, run steps in a reference |
+| 2026-12-17 | [2d0eafb6](https://github.com/NVIDIA/Model-Optimizer/commit/2d0eafb66ab26e4638eb78fbf0cf06c4e7c587f7) | [#3818](https://github.com/NVIDIA/Model-Optimizer/pull/3818) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `infra` | Fix engine_args path in the Lightning DSpark PTQ recipes |
+| 2026-12-17 | [06e6fc92](https://github.com/NVIDIA/Model-Optimizer/commit/06e6fc92b043462e74a5f48d2b468ea6ad159bf9) | [#3790](https://github.com/NVIDIA/Model-Optimizer/pull/3790) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `example` `infra` `speculative_decoding` `tests` `torch` | Add hierarchical LM head router training for speculative-decoding draft heads |
+| 2026-12-17 | [0b7b2c14](https://github.com/NVIDIA/Model-Optimizer/commit/0b7b2c1471416a2c63cd55f72a4dba331cbd061d) | [#3913](https://github.com/NVIDIA/Model-Optimizer/pull/3913) | [@chadvoegele](https://github.com/chadvoegele) | `infra` | Cap PyTorch below 2.16 to prevent quantization import failures |
 | 2026-12-16 | [966971a9](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | [#3181](https://github.com/NVIDIA/Model-Optimizer/pull/3181) | [@mgohil-png](https://github.com/mgohil-png) | `infra` `onnx` `tests` | \[1/12\] Replace legacy DLA helpers with an IR foundation |
 | 2026-12-16 | [8cff1f6f](https://github.com/NVIDIA/Model-Optimizer/commit/8cff1f6ffe517d0cc551871fdcbee8d46cc713f1) | [#3726](https://github.com/NVIDIA/Model-Optimizer/pull/3726) | [@hychiang-git](https://github.com/hychiang-git) | `docs` `infra` | docs: Add DeepSeek-V4-Flash IQ2_XXS PTQ and QAD announcement |
 | 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
@@ -946,4 +952,4 @@
 | 2026-01-14 | [43b3cfa0](https://github.com/NVIDIA/Model-Optimizer/commit/43b3cfa0205b2da2f590ec26048473f9c9120168) | [#776](https://github.com/NVIDIA/Model-Optimizer/pull/776) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `example` `infra` `nas` `pruning` `tests` `torch` | Rename compress to puzzletron |
 
 ---
-**Total: 940 PRs**
+**Total: 946 PRs**

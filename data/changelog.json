@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-18",
+    "commit": "dbae63ecc154f2720774c9d2b98ea5c8b65af4a7",
+    "pr_number": 3920,
+    "author": "MeileiJiang",
+    "title": "Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels",
+    "tags": [
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "commit": "639f0cba7fb0e60f7815e6b974552bbb4e1fedb7",
+    "pr_number": 3908,
+    "author": "yingguo-trt",
+    "title": "Use canonical LICENSE_HEADER in existing deploy_cases YAML files",
+    "tags": [
+      "infra",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "commit": "a74d041ba116f6a0c824a37108e6abcd5e59fd0f",
+    "pr_number": 3923,
+    "author": "kevalmorabia97",
+    "title": "Remove PGP key line from SECURITY.md",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "commit": "8920cd47c9043065243afd483babe03ad1d85687",
     "pr_number": 3888,
@@ -37,6 +71,40 @@
     "title": "Add NVFP4 deployment cases for DeepSeek-V4/V4.1, Qwen3.5/3.6, MiniMax-M2.7, and Kimi-K2.7-Code",
     "tags": [
       "tests"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "commit": "2d0eafb66ab26e4638eb78fbf0cf06c4e7c587f7",
+    "pr_number": 3818,
+    "author": "yeyu-nvidia",
+    "title": "Fix engine_args path in the Lightning DSpark PTQ recipes",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "commit": "06e6fc92b043462e74a5f48d2b468ea6ad159bf9",
+    "pr_number": 3790,
+    "author": "yeyu-nvidia",
+    "title": "Add hierarchical LM head router training for speculative-decoding draft heads",
+    "tags": [
+      "example",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "commit": "0b7b2c1471416a2c63cd55f72a4dba331cbd061d",
+    "pr_number": 3913,
+    "author": "chadvoegele",
+    "title": "Cap PyTorch below 2.16 to prevent quantization import failures",
+    "tags": [
+      "infra"
     ]
   },
   {

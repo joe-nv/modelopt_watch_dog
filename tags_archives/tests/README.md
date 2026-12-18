@@ -4,9 +4,12 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
+| 2026-12-18 | [639f0cba](https://github.com/NVIDIA/Model-Optimizer/commit/639f0cba7fb0e60f7815e6b974552bbb4e1fedb7) | [#3908](https://github.com/NVIDIA/Model-Optimizer/pull/3908) | [@yingguo-trt](https://github.com/yingguo-trt) | `infra` `tests` | Use canonical LICENSE_HEADER in existing deploy_cases YAML files |
 | 2026-12-17 | [526888d0](https://github.com/NVIDIA/Model-Optimizer/commit/526888d00039e047539f3a42c719264de798f18b) | [#3900](https://github.com/NVIDIA/Model-Optimizer/pull/3900) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | \[Test\] Increase default timeout for Hugging Face deployment tests |
 | 2026-12-17 | [06c3449b](https://github.com/NVIDIA/Model-Optimizer/commit/06c3449b99fe92af38e754d7b1b98e7cc734ae80) | [#3892](https://github.com/NVIDIA/Model-Optimizer/pull/3892) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deployment cases for Muse-Glimmer-30B, Mistral-Medium-3.5-128B, and Dory1.0-4B |
 | 2026-12-17 | [85ded84c](https://github.com/NVIDIA/Model-Optimizer/commit/85ded84cf1ee9d1f870750c379aa3cd2de95ff74) | [#3899](https://github.com/NVIDIA/Model-Optimizer/pull/3899) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deployment cases for DeepSeek-V4/V4.1, Qwen3.5/3.6, MiniMax-M2.7, and Kimi-K2.7-Code |
+| 2026-12-17 | [06e6fc92](https://github.com/NVIDIA/Model-Optimizer/commit/06e6fc92b043462e74a5f48d2b468ea6ad159bf9) | [#3790](https://github.com/NVIDIA/Model-Optimizer/pull/3790) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `example` `infra` `speculative_decoding` `tests` `torch` | Add hierarchical LM head router training for speculative-decoding draft heads |
 | 2026-12-16 | [966971a9](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | [#3181](https://github.com/NVIDIA/Model-Optimizer/pull/3181) | [@mgohil-png](https://github.com/mgohil-png) | `infra` `onnx` `tests` | \[1/12\] Replace legacy DLA helpers with an IR foundation |
 | 2026-12-16 | [16cedfb0](https://github.com/NVIDIA/Model-Optimizer/commit/16cedfb04270a45f5464b541122d52107d68b3c6) | [#3867](https://github.com/NVIDIA/Model-Optimizer/pull/3867) | [@sychen52](https://github.com/sychen52) | `core` `example` `infra` `tests` `torch` | Preserve Megatron-Bridge MoE defaults and restore saved expert layouts |
 | 2026-12-16 | [7e23b9d6](https://github.com/NVIDIA/Model-Optimizer/commit/7e23b9d60cad74e77215c1e826bd1eb9c9f3aae0) | [#3288](https://github.com/NVIDIA/Model-Optimizer/pull/3288) | [@ajrasane](https://github.com/ajrasane) | `infra` `quantization` `tests` `torch` | \[2/3\] \[OMNIML-6340\] Add quantize_iq_gsq and GPTQ capture |
@@ -819,4 +822,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 813 PRs**
+**Total: 816 PRs**
