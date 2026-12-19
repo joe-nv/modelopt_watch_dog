@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-19",
+    "commit": "7a0960542eca84541a8e7ff43124b06e42a20019",
+    "pr_number": 3927,
+    "author": "Zhehao-Hu",
+    "title": "Mount SLURM_WORKSPACE into Slurm jobs at its host path",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "commit": "dbae63ecc154f2720774c9d2b98ea5c8b65af4a7",
     "pr_number": 3920,
@@ -29,6 +39,26 @@
     "pr_number": 3923,
     "author": "kevalmorabia97",
     "title": "Remove PGP key line from SECURITY.md",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "commit": "9d10dc9f776aa1e72e2a8723ade7efc030e6d1ae",
+    "pr_number": 3916,
+    "author": "younes-hourri",
+    "title": "Pick vLLM serving images from recipes.vllm.ai in skills",
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "commit": "aaf1697cc3555ea7cdd784af4f6669584927a637",
+    "pr_number": 3911,
+    "author": "cjluo-nv",
+    "title": "Start each shard's hardest tasks first in the GPU-efficient agentic mode",
     "tags": [
       "infra"
     ]

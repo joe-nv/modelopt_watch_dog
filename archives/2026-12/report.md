@@ -8,9 +8,12 @@
 
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
+|  | 2026-12-19 | [7a096054](https://github.com/NVIDIA/Model-Optimizer/commit/7a0960542eca84541a8e7ff43124b06e42a20019) | [#3927](https://github.com/NVIDIA/Model-Optimizer/pull/3927) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Mount SLURM_WORKSPACE into Slurm jobs at its host path |
 |  | 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
 |  | 2026-12-18 | [639f0cba](https://github.com/NVIDIA/Model-Optimizer/commit/639f0cba7fb0e60f7815e6b974552bbb4e1fedb7) | [#3908](https://github.com/NVIDIA/Model-Optimizer/pull/3908) | [@yingguo-trt](https://github.com/yingguo-trt) | `infra` `tests` | Use canonical LICENSE_HEADER in existing deploy_cases YAML files |
 |  | 2026-12-18 | [a74d041b](https://github.com/NVIDIA/Model-Optimizer/commit/a74d041ba116f6a0c824a37108e6abcd5e59fd0f) | [#3923](https://github.com/NVIDIA/Model-Optimizer/pull/3923) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Remove PGP key line from SECURITY.md |
+|  | 2026-12-18 | [9d10dc9f](https://github.com/NVIDIA/Model-Optimizer/commit/9d10dc9f776aa1e72e2a8723ade7efc030e6d1ae) | [#3916](https://github.com/NVIDIA/Model-Optimizer/pull/3916) | [@younes-hourri](https://github.com/younes-hourri) | `infra` | Pick vLLM serving images from recipes.vllm.ai in skills |
+|  | 2026-12-18 | [aaf1697c](https://github.com/NVIDIA/Model-Optimizer/commit/aaf1697cc3555ea7cdd784af4f6669584927a637) | [#3911](https://github.com/NVIDIA/Model-Optimizer/pull/3911) | [@cjluo-nv](https://github.com/cjluo-nv) | `infra` | Start each shard's hardest tasks first in the GPU-efficient agentic mode |
 |  | 2026-12-17 | [8920cd47](https://github.com/NVIDIA/Model-Optimizer/commit/8920cd47c9043065243afd483babe03ad1d85687) | [#3888](https://github.com/NVIDIA/Model-Optimizer/pull/3888) | [@juhi10071998](https://github.com/juhi10071998) | `infra` | \[3/5\] Evaluation guidance for NeMo Gym only: interpret and verify, run steps in a reference |
 |  | 2026-12-17 | [526888d0](https://github.com/NVIDIA/Model-Optimizer/commit/526888d00039e047539f3a42c719264de798f18b) | [#3900](https://github.com/NVIDIA/Model-Optimizer/pull/3900) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | \[Test\] Increase default timeout for Hugging Face deployment tests |
 |  | 2026-12-17 | [06c3449b](https://github.com/NVIDIA/Model-Optimizer/commit/06c3449b99fe92af38e754d7b1b98e7cc734ae80) | [#3892](https://github.com/NVIDIA/Model-Optimizer/pull/3892) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deployment cases for Muse-Glimmer-30B, Mistral-Medium-3.5-128B, and Dory1.0-4B |
@@ -122,4 +125,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 112 PRs** | **Highlighted: 15**
+**Total: 115 PRs** | **Highlighted: 15**

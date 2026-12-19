@@ -14,7 +14,7 @@ Click a tag to see its full history.
 | [`example`](example/) | example scripts and notebooks | 422 |
 | [`experimental`](experimental/) | experimental features, research prototypes | 9 |
 | [`export`](export/) | model export, torch-to-ONNX conversion | 265 |
-| [`infra`](infra/) | CI/CD, build system, GitHub/GitLab config, packaging | 946 |
+| [`infra`](infra/) | CI/CD, build system, GitHub/GitLab config, packaging | 949 |
 | [`nas`](nas/) | neural architecture search, hyperparameter optimization | 25 |
 | [`onnx`](onnx/) | modelopt.onnx - ONNX graph optimization, autocast, ONNX-specific quantization | 159 |
 | [`peft`](peft/) | parameter-efficient fine-tuning, LoRA, adapters | 2 |
