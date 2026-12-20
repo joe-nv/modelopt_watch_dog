@@ -9,6 +9,7 @@
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
 |  | 2026-12-19 | [7a096054](https://github.com/NVIDIA/Model-Optimizer/commit/7a0960542eca84541a8e7ff43124b06e42a20019) | [#3927](https://github.com/NVIDIA/Model-Optimizer/pull/3927) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Mount SLURM_WORKSPACE into Slurm jobs at its host path |
+|  | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 |  | 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
 |  | 2026-12-18 | [639f0cba](https://github.com/NVIDIA/Model-Optimizer/commit/639f0cba7fb0e60f7815e6b974552bbb4e1fedb7) | [#3908](https://github.com/NVIDIA/Model-Optimizer/pull/3908) | [@yingguo-trt](https://github.com/yingguo-trt) | `infra` `tests` | Use canonical LICENSE_HEADER in existing deploy_cases YAML files |
 |  | 2026-12-18 | [a74d041b](https://github.com/NVIDIA/Model-Optimizer/commit/a74d041ba116f6a0c824a37108e6abcd5e59fd0f) | [#3923](https://github.com/NVIDIA/Model-Optimizer/pull/3923) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Remove PGP key line from SECURITY.md |
@@ -125,4 +126,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 115 PRs** | **Highlighted: 15**
+**Total: 116 PRs** | **Highlighted: 15**

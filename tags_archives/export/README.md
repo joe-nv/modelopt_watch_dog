@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 | 2026-12-14 | [1069db83](https://github.com/NVIDIA/Model-Optimizer/commit/1069db83bf52cdfbe73ae0d84c6b7f8a0312c33f) | [#3809](https://github.com/NVIDIA/Model-Optimizer/pull/3809) | [@Fridah-nv](https://github.com/Fridah-nv) | `export` `infra` `quantization` `tests` `torch` | Export PRQ weights to unified HF checkpoints |
 | 2026-12-14 | [29d505ac](https://github.com/NVIDIA/Model-Optimizer/commit/29d505acbc7c95d49df1908acd419e04be404107) | [#3860](https://github.com/NVIDIA/Model-Optimizer/pull/3860) | [@sychen52](https://github.com/sychen52) | `export` `onnx` `quantization` `tests` `torch` | Preserve negative zero when packing NVFP4 weights |
 | 2026-12-11 | [fc5e81dc](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | [#3810](https://github.com/NVIDIA/Model-Optimizer/pull/3810) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `example` `export` `infra` `tests` `torch` | Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts |
@@ -271,4 +272,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 265 PRs**
+**Total: 266 PRs**

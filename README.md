@@ -79,6 +79,7 @@ See [`tags_archives/README.md`](tags_archives/README.md) for the full index.
 <!-- CHANGELOG_TABLE -->
 | Date | Commit | PR | Author | Tags | Description |
 |------|--------|-------|--------|------|-------------|
+| 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 | 2026-12-19 | [7a096054](https://github.com/NVIDIA/Model-Optimizer/commit/7a0960542eca84541a8e7ff43124b06e42a20019) | [#3927](https://github.com/NVIDIA/Model-Optimizer/pull/3927) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Mount SLURM_WORKSPACE into Slurm jobs at its host path |
 | 2026-12-18 | [9d10dc9f](https://github.com/NVIDIA/Model-Optimizer/commit/9d10dc9f776aa1e72e2a8723ade7efc030e6d1ae) | [#3916](https://github.com/NVIDIA/Model-Optimizer/pull/3916) | [@younes-hourri](https://github.com/younes-hourri) | `infra` | Pick vLLM serving images from recipes.vllm.ai in skills |
 | 2026-12-18 | [aaf1697c](https://github.com/NVIDIA/Model-Optimizer/commit/aaf1697cc3555ea7cdd784af4f6669584927a637) | [#3911](https://github.com/NVIDIA/Model-Optimizer/pull/3911) | [@cjluo-nv](https://github.com/cjluo-nv) | `infra` | Start each shard's hardest tasks first in the GPU-efficient agentic mode |

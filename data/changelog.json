@@ -10,6 +10,24 @@
     ]
   },
   {
+    "date": "2026-12-19",
+    "commit": "38d15677068f1d923d0066dd7c50060506a9adc2",
+    "pr_number": 3690,
+    "author": "kevalmorabia97",
+    "title": "Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds",
+    "tags": [
+      "core",
+      "docs",
+      "example",
+      "export",
+      "infra",
+      "pruning",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "commit": "dbae63ecc154f2720774c9d2b98ea5c8b65af4a7",
     "pr_number": 3920,
