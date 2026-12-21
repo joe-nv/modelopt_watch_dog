@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-21",
+    "commit": "6091b652ffc06a5b89681175bf79e5673ad23e4b",
+    "pr_number": 3887,
+    "author": "yingguo-trt",
+    "title": "Add deployment test cases for GLM-5.3 and GLM-5.3-Flash NVFP4 checkpoints",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
     "date": "2026-12-19",
     "commit": "7a0960542eca84541a8e7ff43124b06e42a20019",
     "pr_number": 3927,

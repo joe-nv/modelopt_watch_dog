@@ -22,7 +22,7 @@ Click a tag to see its full history.
 | [`quantization`](quantization/) | post-training quantization (PTQ), QAT, QAD, calibration, quantized layers | 467 |
 | [`sparsity`](sparsity/) | weight sparsity, attention sparsity | 60 |
 | [`speculative_decoding`](speculative_decoding/) | speculative decoding, Eagle, Medusa, draft models | 147 |
-| [`tests`](tests/) | test infrastructure, test utilities | 817 |
+| [`tests`](tests/) | test infrastructure, test utilities | 818 |
 | [`torch`](torch/) | modelopt.torch - PyTorch optimization core library | 818 |
 | [`vllm`](vllm/) | vLLM serving and integration | 40 |
 | [`vlm`](vlm/) | vision-language model optimization | 6 |
