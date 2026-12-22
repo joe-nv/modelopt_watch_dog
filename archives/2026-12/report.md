@@ -8,7 +8,11 @@
 
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
+|  | 2026-12-22 | [00217cca](https://github.com/NVIDIA/Model-Optimizer/commit/00217cca67a2f617773ab48306cf09c12d82f890) | [#3943](https://github.com/NVIDIA/Model-Optimizer/pull/3943) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deploy cases for Qwen4-35B, Step-3.7-Flash, and K-EXAONE-2.0 |
+|  | 2026-12-22 | [ccc70515](https://github.com/NVIDIA/Model-Optimizer/commit/ccc70515d50a70f19a6fa3cbe6b26f3c20db1ada) | [#3951](https://github.com/NVIDIA/Model-Optimizer/pull/3951) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Note the Megatron export models dropped from nemo:27.02 in the changelog |
 |  | 2026-12-21 | [6091b652](https://github.com/NVIDIA/Model-Optimizer/commit/6091b652ffc06a5b89681175bf79e5673ad23e4b) | [#3887](https://github.com/NVIDIA/Model-Optimizer/pull/3887) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add deployment test cases for GLM-5.3 and GLM-5.3-Flash NVFP4 checkpoints |
+|  | 2026-12-21 | [9e614159](https://github.com/NVIDIA/Model-Optimizer/commit/9e6141594942150688392f4ecb58e123fc66765d) | [#3949](https://github.com/NVIDIA/Model-Optimizer/pull/3949) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Spec-dec validate: check the target layers the engine captures |
+|  | 2026-12-21 | [3f0dba66](https://github.com/NVIDIA/Model-Optimizer/commit/3f0dba668941fd674db1f7b4c708453c547a93d3) | [#3948](https://github.com/NVIDIA/Model-Optimizer/pull/3948) | [@meenchen](https://github.com/meenchen) | `infra` `tests` | \[NVBug 7128605\] Fix Qwen3.5 W4A8 AutoQuantize QKV loading in TensorRT-LLM |
 |  | 2026-12-19 | [7a096054](https://github.com/NVIDIA/Model-Optimizer/commit/7a0960542eca84541a8e7ff43124b06e42a20019) | [#3927](https://github.com/NVIDIA/Model-Optimizer/pull/3927) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Mount SLURM_WORKSPACE into Slurm jobs at its host path |
 |  | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 |  | 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
@@ -127,4 +131,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 117 PRs** | **Highlighted: 15**
+**Total: 121 PRs** | **Highlighted: 15**

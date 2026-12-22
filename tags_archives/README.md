@@ -14,7 +14,7 @@ Click a tag to see its full history.
 | [`example`](example/) | example scripts and notebooks | 423 |
 | [`experimental`](experimental/) | experimental features, research prototypes | 9 |
 | [`export`](export/) | model export, torch-to-ONNX conversion | 266 |
-| [`infra`](infra/) | CI/CD, build system, GitHub/GitLab config, packaging | 950 |
+| [`infra`](infra/) | CI/CD, build system, GitHub/GitLab config, packaging | 953 |
 | [`nas`](nas/) | neural architecture search, hyperparameter optimization | 25 |
 | [`onnx`](onnx/) | modelopt.onnx - ONNX graph optimization, autocast, ONNX-specific quantization | 159 |
 | [`peft`](peft/) | parameter-efficient fine-tuning, LoRA, adapters | 2 |
@@ -22,7 +22,7 @@ Click a tag to see its full history.
 | [`quantization`](quantization/) | post-training quantization (PTQ), QAT, QAD, calibration, quantized layers | 467 |
 | [`sparsity`](sparsity/) | weight sparsity, attention sparsity | 60 |
 | [`speculative_decoding`](speculative_decoding/) | speculative decoding, Eagle, Medusa, draft models | 147 |
-| [`tests`](tests/) | test infrastructure, test utilities | 818 |
+| [`tests`](tests/) | test infrastructure, test utilities | 820 |
 | [`torch`](torch/) | modelopt.torch - PyTorch optimization core library | 818 |
 | [`vllm`](vllm/) | vLLM serving and integration | 40 |
 | [`vlm`](vlm/) | vision-language model optimization | 6 |
