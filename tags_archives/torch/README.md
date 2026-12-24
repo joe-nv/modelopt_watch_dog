@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 | 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
 | 2026-12-17 | [06e6fc92](https://github.com/NVIDIA/Model-Optimizer/commit/06e6fc92b043462e74a5f48d2b468ea6ad159bf9) | [#3790](https://github.com/NVIDIA/Model-Optimizer/pull/3790) | [@yeyu-nvidia](https://github.com/yeyu-nvidia) | `example` `infra` `speculative_decoding` `tests` `torch` | Add hierarchical LM head router training for speculative-decoding draft heads |
@@ -824,4 +825,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 818 PRs**
+**Total: 819 PRs**

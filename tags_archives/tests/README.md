@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-22 | [00217cca](https://github.com/NVIDIA/Model-Optimizer/commit/00217cca67a2f617773ab48306cf09c12d82f890) | [#3943](https://github.com/NVIDIA/Model-Optimizer/pull/3943) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deploy cases for Qwen4-35B, Step-3.7-Flash, and K-EXAONE-2.0 |
 | 2026-12-21 | [6091b652](https://github.com/NVIDIA/Model-Optimizer/commit/6091b652ffc06a5b89681175bf79e5673ad23e4b) | [#3887](https://github.com/NVIDIA/Model-Optimizer/pull/3887) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add deployment test cases for GLM-5.3 and GLM-5.3-Flash NVFP4 checkpoints |
 | 2026-12-21 | [3f0dba66](https://github.com/NVIDIA/Model-Optimizer/commit/3f0dba668941fd674db1f7b4c708453c547a93d3) | [#3948](https://github.com/NVIDIA/Model-Optimizer/pull/3948) | [@meenchen](https://github.com/meenchen) | `infra` `tests` | \[NVBug 7128605\] Fix Qwen3.5 W4A8 AutoQuantize QKV loading in TensorRT-LLM |
@@ -826,4 +827,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 820 PRs**
+**Total: 821 PRs**

@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-23",
+    "commit": "bcfdb89af648fb2a474929591d7fd459c842f9ab",
+    "pr_number": 3959,
+    "author": "meenchen",
+    "title": "Share global QKV weight scales when HF export skips the MTP head",
+    "tags": [
+      "export",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "commit": "00217cca67a2f617773ab48306cf09c12d82f890",
     "pr_number": 3943,

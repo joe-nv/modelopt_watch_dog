@@ -79,6 +79,7 @@ See [`tags_archives/README.md`](tags_archives/README.md) for the full index.
 <!-- CHANGELOG_TABLE -->
 | Date | Commit | PR | Author | Tags | Description |
 |------|--------|-------|--------|------|-------------|
+| 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-22 | [00217cca](https://github.com/NVIDIA/Model-Optimizer/commit/00217cca67a2f617773ab48306cf09c12d82f890) | [#3943](https://github.com/NVIDIA/Model-Optimizer/pull/3943) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deploy cases for Qwen4-35B, Step-3.7-Flash, and K-EXAONE-2.0 |
 | 2026-12-22 | [ccc70515](https://github.com/NVIDIA/Model-Optimizer/commit/ccc70515d50a70f19a6fa3cbe6b26f3c20db1ada) | [#3951](https://github.com/NVIDIA/Model-Optimizer/pull/3951) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Note the Megatron export models dropped from nemo:27.02 in the changelog |
 | 2026-12-21 | [9e614159](https://github.com/NVIDIA/Model-Optimizer/commit/9e6141594942150688392f4ecb58e123fc66765d) | [#3949](https://github.com/NVIDIA/Model-Optimizer/pull/3949) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Spec-dec validate: check the target layers the engine captures |

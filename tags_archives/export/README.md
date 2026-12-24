@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 | 2026-12-14 | [1069db83](https://github.com/NVIDIA/Model-Optimizer/commit/1069db83bf52cdfbe73ae0d84c6b7f8a0312c33f) | [#3809](https://github.com/NVIDIA/Model-Optimizer/pull/3809) | [@Fridah-nv](https://github.com/Fridah-nv) | `export` `infra` `quantization` `tests` `torch` | Export PRQ weights to unified HF checkpoints |
 | 2026-12-14 | [29d505ac](https://github.com/NVIDIA/Model-Optimizer/commit/29d505acbc7c95d49df1908acd419e04be404107) | [#3860](https://github.com/NVIDIA/Model-Optimizer/pull/3860) | [@sychen52](https://github.com/sychen52) | `export` `onnx` `quantization` `tests` `torch` | Preserve negative zero when packing NVFP4 weights |
@@ -272,4 +273,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 266 PRs**
+**Total: 267 PRs**
