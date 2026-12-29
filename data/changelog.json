@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-29",
+    "commit": "1c74ff1cb2791f3c670462ca6b86575b3b5d5d25",
+    "pr_number": 3952,
+    "author": "yingguo-trt",
+    "title": "Add TRT-LLM VisualGen deploy cases for MiniMax-H3 NVFP4 and FP8",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "commit": "e7cebd46d3fe6b174864eaa3eaf0d384a703c3fe",
+    "pr_number": 3988,
+    "author": "yingguo-trt",
+    "title": "Add vLLM deploy case for Qwen4-35B-A3B-FP4-Local",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "commit": "e9aaed0351d1d684891451dc11e7d0521b3ba55b",
+    "pr_number": 3987,
+    "author": "kevalmorabia97",
+    "title": "Sample calibration data randomly and pack each source into its own rows",
+    "tags": [
+      "core",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "commit": "bcfdb89af648fb2a474929591d7fd459c842f9ab",
     "pr_number": 3959,

@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-29 | [e9aaed03](https://github.com/NVIDIA/Model-Optimizer/commit/e9aaed0351d1d684891451dc11e7d0521b3ba55b) | [#3987](https://github.com/NVIDIA/Model-Optimizer/pull/3987) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Sample calibration data randomly and pack each source into its own rows |
 | 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 | 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
@@ -825,4 +826,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 819 PRs**
+**Total: 820 PRs**

@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-29 | [e9aaed03](https://github.com/NVIDIA/Model-Optimizer/commit/e9aaed0351d1d684891451dc11e7d0521b3ba55b) | [#3987](https://github.com/NVIDIA/Model-Optimizer/pull/3987) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Sample calibration data randomly and pack each source into its own rows |
 | 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-22 | [ccc70515](https://github.com/NVIDIA/Model-Optimizer/commit/ccc70515d50a70f19a6fa3cbe6b26f3c20db1ada) | [#3951](https://github.com/NVIDIA/Model-Optimizer/pull/3951) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `infra` | Note the Megatron export models dropped from nemo:27.02 in the changelog |
 | 2026-12-21 | [9e614159](https://github.com/NVIDIA/Model-Optimizer/commit/9e6141594942150688392f4ecb58e123fc66765d) | [#3949](https://github.com/NVIDIA/Model-Optimizer/pull/3949) | [@Zhehao-Hu](https://github.com/Zhehao-Hu) | `infra` | Spec-dec validate: check the target layers the engine captures |
@@ -960,4 +961,4 @@
 | 2026-01-14 | [43b3cfa0](https://github.com/NVIDIA/Model-Optimizer/commit/43b3cfa0205b2da2f590ec26048473f9c9120168) | [#776](https://github.com/NVIDIA/Model-Optimizer/pull/776) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `example` `infra` `nas` `pruning` `tests` `torch` | Rename compress to puzzletron |
 
 ---
-**Total: 954 PRs**
+**Total: 955 PRs**

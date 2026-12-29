@@ -4,6 +4,9 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-29 | [1c74ff1c](https://github.com/NVIDIA/Model-Optimizer/commit/1c74ff1cb2791f3c670462ca6b86575b3b5d5d25) | [#3952](https://github.com/NVIDIA/Model-Optimizer/pull/3952) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add TRT-LLM VisualGen deploy cases for MiniMax-H3 NVFP4 and FP8 |
+| 2026-12-29 | [e7cebd46](https://github.com/NVIDIA/Model-Optimizer/commit/e7cebd46d3fe6b174864eaa3eaf0d384a703c3fe) | [#3988](https://github.com/NVIDIA/Model-Optimizer/pull/3988) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add vLLM deploy case for Qwen4-35B-A3B-FP4-Local |
+| 2026-12-29 | [e9aaed03](https://github.com/NVIDIA/Model-Optimizer/commit/e9aaed0351d1d684891451dc11e7d0521b3ba55b) | [#3987](https://github.com/NVIDIA/Model-Optimizer/pull/3987) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Sample calibration data randomly and pack each source into its own rows |
 | 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-22 | [00217cca](https://github.com/NVIDIA/Model-Optimizer/commit/00217cca67a2f617773ab48306cf09c12d82f890) | [#3943](https://github.com/NVIDIA/Model-Optimizer/pull/3943) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add NVFP4 deploy cases for Qwen4-35B, Step-3.7-Flash, and K-EXAONE-2.0 |
 | 2026-12-21 | [6091b652](https://github.com/NVIDIA/Model-Optimizer/commit/6091b652ffc06a5b89681175bf79e5673ad23e4b) | [#3887](https://github.com/NVIDIA/Model-Optimizer/pull/3887) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add deployment test cases for GLM-5.3 and GLM-5.3-Flash NVFP4 checkpoints |
@@ -827,4 +830,4 @@
 | 2025-12-10 | [c77eebca](https://github.com/NVIDIA/Model-Optimizer/commit/c77eebcaccaf3b603f03b7900a972a57249e2e17) | [#650](https://github.com/NVIDIA/Model-Optimizer/pull/650) | [@noeyy-mino](https://github.com/noeyy-mino) | `tests` | Noeyy/add new ckpts test cases |
 
 ---
-**Total: 821 PRs**
+**Total: 824 PRs**
