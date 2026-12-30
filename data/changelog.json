@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-30",
+    "commit": "b4262b2e3404b1892feceec9f08b108b5446548f",
+    "pr_number": 3998,
+    "author": "yingguo-trt",
+    "title": "Migrate Wan2.2 T2V A14B deploy cases to TRT-LLM VisualGen",
+    "tags": [
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "commit": "32306d8ae6ada1897c63f888286c2b6ce8e9fa01",
+    "pr_number": 3723,
+    "author": "Tracy-123-dev",
+    "title": "Fix HF PTQ preflight device placement",
+    "tags": [
+      "core",
+      "infra",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "commit": "cd1fc2345e95d31f6779c394303eb4b681883bee",
+    "pr_number": 3939,
+    "author": "avalliappan-nvidia",
+    "title": "feat(speculative): train EAGLE-3 drafts at a width other than the target's",
+    "tags": [
+      "example",
+      "export",
+      "infra",
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "commit": "1c74ff1cb2791f3c670462ca6b86575b3b5d5d25",
     "pr_number": 3952,

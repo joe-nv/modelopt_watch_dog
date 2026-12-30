@@ -8,6 +8,9 @@
 
 | Focus | Date | Commit | PR | Author | Tags | Description |
 |:-----:|------|--------|-------|--------|------|-------------|
+|  | 2026-12-30 | [b4262b2e](https://github.com/NVIDIA/Model-Optimizer/commit/b4262b2e3404b1892feceec9f08b108b5446548f) | [#3998](https://github.com/NVIDIA/Model-Optimizer/pull/3998) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Migrate Wan2.2 T2V A14B deploy cases to TRT-LLM VisualGen |
+|  | 2026-12-30 | [32306d8a](https://github.com/NVIDIA/Model-Optimizer/commit/32306d8ae6ada1897c63f888286c2b6ce8e9fa01) | [#3723](https://github.com/NVIDIA/Model-Optimizer/pull/3723) | [@Tracy-123-dev](https://github.com/Tracy-123-dev) | `core` `infra` `tests` `torch` | Fix HF PTQ preflight device placement |
+|  | 2026-12-30 | [cd1fc234](https://github.com/NVIDIA/Model-Optimizer/commit/cd1fc2345e95d31f6779c394303eb4b681883bee) | [#3939](https://github.com/NVIDIA/Model-Optimizer/pull/3939) | [@avalliappan-nvidia](https://github.com/avalliappan-nvidia) | `example` `export` `infra` `speculative_decoding` `tests` `torch` | feat(speculative): train EAGLE-3 drafts at a width other than the target's |
 |  | 2026-12-29 | [1c74ff1c](https://github.com/NVIDIA/Model-Optimizer/commit/1c74ff1cb2791f3c670462ca6b86575b3b5d5d25) | [#3952](https://github.com/NVIDIA/Model-Optimizer/pull/3952) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add TRT-LLM VisualGen deploy cases for MiniMax-H3 NVFP4 and FP8 |
 |  | 2026-12-29 | [e7cebd46](https://github.com/NVIDIA/Model-Optimizer/commit/e7cebd46d3fe6b174864eaa3eaf0d384a703c3fe) | [#3988](https://github.com/NVIDIA/Model-Optimizer/pull/3988) | [@yingguo-trt](https://github.com/yingguo-trt) | `tests` | Add vLLM deploy case for Qwen4-35B-A3B-FP4-Local |
 |  | 2026-12-29 | [e9aaed03](https://github.com/NVIDIA/Model-Optimizer/commit/e9aaed0351d1d684891451dc11e7d0521b3ba55b) | [#3987](https://github.com/NVIDIA/Model-Optimizer/pull/3987) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Sample calibration data randomly and pack each source into its own rows |
@@ -135,4 +138,4 @@
 |  | 2026-12-01 | [4d656648](https://github.com/NVIDIA/Model-Optimizer/commit/4d6566483885fe75781adc3a2026a6d4d5136c2a) | [#3666](https://github.com/NVIDIA/Model-Optimizer/pull/3666) | [@sychen52](https://github.com/sychen52) | `core` `example` `export` `infra` `quantization` `tests` `torch` | \[Cherry-pick\] PRs #3351 #3366 #3454 #3287 #3634 #3502 #3505 #3377 |
 
 ---
-**Total: 125 PRs** | **Highlighted: 15**
+**Total: 128 PRs** | **Highlighted: 15**
