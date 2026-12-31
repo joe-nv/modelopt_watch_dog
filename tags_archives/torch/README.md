@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2026-12-31 | [56e0f13a](https://github.com/NVIDIA/Model-Optimizer/commit/56e0f13a042f8791b2bab23131d148193a51dc49) | [#3981](https://github.com/NVIDIA/Model-Optimizer/pull/3981) | [@yueshen2016](https://github.com/yueshen2016) | `core` `infra` `quantization` `tests` `torch` | Support Megatron SSA operand quantization for PTQ |
 | 2026-12-30 | [32306d8a](https://github.com/NVIDIA/Model-Optimizer/commit/32306d8ae6ada1897c63f888286c2b6ce8e9fa01) | [#3723](https://github.com/NVIDIA/Model-Optimizer/pull/3723) | [@Tracy-123-dev](https://github.com/Tracy-123-dev) | `core` `infra` `tests` `torch` | Fix HF PTQ preflight device placement |
 | 2026-12-30 | [cd1fc234](https://github.com/NVIDIA/Model-Optimizer/commit/cd1fc2345e95d31f6779c394303eb4b681883bee) | [#3939](https://github.com/NVIDIA/Model-Optimizer/pull/3939) | [@avalliappan-nvidia](https://github.com/avalliappan-nvidia) | `example` `export` `infra` `speculative_decoding` `tests` `torch` | feat(speculative): train EAGLE-3 drafts at a width other than the target's |
 | 2026-12-29 | [e9aaed03](https://github.com/NVIDIA/Model-Optimizer/commit/e9aaed0351d1d684891451dc11e7d0521b3ba55b) | [#3987](https://github.com/NVIDIA/Model-Optimizer/pull/3987) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `infra` `tests` `torch` | Sample calibration data randomly and pack each source into its own rows |
@@ -828,4 +829,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 822 PRs**
+**Total: 823 PRs**

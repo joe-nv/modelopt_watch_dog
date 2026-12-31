@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-31",
+    "commit": "32fe5471cbb12c4d14e613a2935ef4d7db7aa438",
+    "pr_number": 4000,
+    "author": "LfWhat",
+    "title": "Fix GatedDeltaNet fake quantization with fla-core 0.6.1 and 0.6.2",
+    "tags": [
+      "infra",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "56e0f13a042f8791b2bab23131d148193a51dc49",
+    "pr_number": 3981,
+    "author": "yueshen2016",
+    "title": "Support Megatron SSA operand quantization for PTQ",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "commit": "b4262b2e3404b1892feceec9f08b108b5446548f",
     "pr_number": 3998,
