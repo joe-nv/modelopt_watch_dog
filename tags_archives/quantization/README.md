@@ -4,7 +4,11 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2027-01-01 | [26a8198a](https://github.com/NVIDIA/Model-Optimizer/commit/26a8198a46860098f33570abd216d7238b0d643d) | [#3961](https://github.com/NVIDIA/Model-Optimizer/pull/3961) | [@haoxiz-nvidia](https://github.com/haoxiz-nvidia) | `docs` `example` `export` `infra` `onnx` `quantization` `tests` `torch` | Fix ONNX Runtime on ARM64 and use ONNX Runtime 1.32 on Linux |
+| 2027-01-01 | [ca2e5d8f](https://github.com/NVIDIA/Model-Optimizer/commit/ca2e5d8fbb0b7afc72f954e98595d4d33d93d16d) | [#3633](https://github.com/NVIDIA/Model-Optimizer/pull/3633) | [@meenchen](https://github.com/meenchen) | `quantization` `tests` `torch` | \[4/4\] mse/local_hessian: free the calibrators' copies of the weight block amaxes |
 | 2026-12-31 | [56e0f13a](https://github.com/NVIDIA/Model-Optimizer/commit/56e0f13a042f8791b2bab23131d148193a51dc49) | [#3981](https://github.com/NVIDIA/Model-Optimizer/pull/3981) | [@yueshen2016](https://github.com/yueshen2016) | `core` `infra` `quantization` `tests` `torch` | Support Megatron SSA operand quantization for PTQ |
+| 2026-12-31 | [5d2fa558](https://github.com/NVIDIA/Model-Optimizer/commit/5d2fa5585b2af3aedd034a884a01253c3c135fef) | [#3864](https://github.com/NVIDIA/Model-Optimizer/pull/3864) | [@sychen52](https://github.com/sychen52) | `example` `export` `infra` `quantization` `tests` `torch` | Save calibrated Hugging Face PTQ checkpoints before deployment export |
+| 2026-12-31 | [f91ca52a](https://github.com/NVIDIA/Model-Optimizer/commit/f91ca52ad3c3d5343d62bbb6a2f5d9181cc0aefa) | [#3632](https://github.com/NVIDIA/Model-Optimizer/pull/3632) | [@meenchen](https://github.com/meenchen) | `core` `infra` `quantization` `tests` `torch` | \[3/4\] local_hessian: sum the per-block Hessians over data-parallel ranks |
 | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
 | 2026-12-18 | [dbae63ec](https://github.com/NVIDIA/Model-Optimizer/commit/dbae63ecc154f2720774c9d2b98ea5c8b65af4a7) | [#3920](https://github.com/NVIDIA/Model-Optimizer/pull/3920) | [@MeileiJiang](https://github.com/MeileiJiang) | `infra` `quantization` `tests` `torch` | Fix int32 offset overflow in the NVFP4 FP8 scale sweep kernels |
 | 2026-12-16 | [7e23b9d6](https://github.com/NVIDIA/Model-Optimizer/commit/7e23b9d60cad74e77215c1e826bd1eb9c9f3aae0) | [#3288](https://github.com/NVIDIA/Model-Optimizer/pull/3288) | [@ajrasane](https://github.com/ajrasane) | `infra` `quantization` `tests` `torch` | \[2/3\] \[OMNIML-6340\] Add quantize_iq_gsq and GPTQ capture |
@@ -474,4 +478,4 @@
 | 2026-01-13 | [18d9b1ee](https://github.com/NVIDIA/Model-Optimizer/commit/18d9b1eea40465f73760db3b1a37cd210d553d40) | [#613](https://github.com/NVIDIA/Model-Optimizer/pull/613) | [@Fridah-nv](https://github.com/Fridah-nv) | `quantization` `tests` `torch` | Add static per block MSE for NVFP4 weight |
 
 ---
-**Total: 468 PRs**
+**Total: 472 PRs**

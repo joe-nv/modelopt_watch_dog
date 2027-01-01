@@ -4,6 +4,8 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2027-01-01 | [26a8198a](https://github.com/NVIDIA/Model-Optimizer/commit/26a8198a46860098f33570abd216d7238b0d643d) | [#3961](https://github.com/NVIDIA/Model-Optimizer/pull/3961) | [@haoxiz-nvidia](https://github.com/haoxiz-nvidia) | `docs` `example` `export` `infra` `onnx` `quantization` `tests` `torch` | Fix ONNX Runtime on ARM64 and use ONNX Runtime 1.32 on Linux |
+| 2026-12-31 | [5d2fa558](https://github.com/NVIDIA/Model-Optimizer/commit/5d2fa5585b2af3aedd034a884a01253c3c135fef) | [#3864](https://github.com/NVIDIA/Model-Optimizer/pull/3864) | [@sychen52](https://github.com/sychen52) | `example` `export` `infra` `quantization` `tests` `torch` | Save calibrated Hugging Face PTQ checkpoints before deployment export |
 | 2026-12-30 | [cd1fc234](https://github.com/NVIDIA/Model-Optimizer/commit/cd1fc2345e95d31f6779c394303eb4b681883bee) | [#3939](https://github.com/NVIDIA/Model-Optimizer/pull/3939) | [@avalliappan-nvidia](https://github.com/avalliappan-nvidia) | `example` `export` `infra` `speculative_decoding` `tests` `torch` | feat(speculative): train EAGLE-3 drafts at a width other than the target's |
 | 2026-12-23 | [bcfdb89a](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | [#3959](https://github.com/NVIDIA/Model-Optimizer/pull/3959) | [@meenchen](https://github.com/meenchen) | `export` `infra` `tests` `torch` | Share global QKV weight scales when HF export skips the MTP head |
 | 2026-12-19 | [38d15677](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | [#3690](https://github.com/NVIDIA/Model-Optimizer/pull/3690) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `infra` `pruning` `quantization` `tests` `torch` | Move the Megatron CI lanes to NeMo 26.12 and drop older-container workarounds |
@@ -274,4 +276,4 @@
 | 2026-01-13 | [9de4877d](https://github.com/NVIDIA/Model-Optimizer/commit/9de4877d27cd6a9f1fe8ab52881bb6ee09128b2d) | [#626](https://github.com/NVIDIA/Model-Optimizer/pull/626) | [@kevalmorabia97](https://github.com/kevalmorabia97) | `core` `docs` `example` `export` `onnx` `quantization` `sparsity` `torch` | \[1/2\] Address security concerns in code |
 
 ---
-**Total: 268 PRs**
+**Total: 270 PRs**

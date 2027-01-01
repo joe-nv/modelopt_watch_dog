@@ -4,6 +4,7 @@
 
 | Date | Commit | PR | Author | All Tags | Description |
 |------|--------|-------|--------|----------|-------------|
+| 2027-01-01 | [26a8198a](https://github.com/NVIDIA/Model-Optimizer/commit/26a8198a46860098f33570abd216d7238b0d643d) | [#3961](https://github.com/NVIDIA/Model-Optimizer/pull/3961) | [@haoxiz-nvidia](https://github.com/haoxiz-nvidia) | `docs` `example` `export` `infra` `onnx` `quantization` `tests` `torch` | Fix ONNX Runtime on ARM64 and use ONNX Runtime 1.32 on Linux |
 | 2026-12-16 | [966971a9](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | [#3181](https://github.com/NVIDIA/Model-Optimizer/pull/3181) | [@mgohil-png](https://github.com/mgohil-png) | `infra` `onnx` `tests` | \[1/12\] Replace legacy DLA helpers with an IR foundation |
 | 2026-12-14 | [29d505ac](https://github.com/NVIDIA/Model-Optimizer/commit/29d505acbc7c95d49df1908acd419e04be404107) | [#3860](https://github.com/NVIDIA/Model-Optimizer/pull/3860) | [@sychen52](https://github.com/sychen52) | `export` `onnx` `quantization` `tests` `torch` | Preserve negative zero when packing NVFP4 weights |
 | 2026-12-10 | [356b061d](https://github.com/NVIDIA/Model-Optimizer/commit/356b061dd30b18bba1c6d18463f39821b87ca097) | [#3716](https://github.com/NVIDIA/Model-Optimizer/pull/3716) | [@joe-nv](https://github.com/joe-nv) | `onnx` `tests` | test(onnx): expand unit test coverage for quantization and graph surgery |
@@ -165,4 +166,4 @@
 | 2026-01-13 | [b4c77c0d](https://github.com/NVIDIA/Model-Optimizer/commit/b4c77c0d9b79a2ffdae554720ab70aa8d428aab5) | [#777](https://github.com/NVIDIA/Model-Optimizer/pull/777) | [@ajrasane](https://github.com/ajrasane) | `onnx` `quantization` | \[NVBUG 5801937\] Disable dq_only by default |
 
 ---
-**Total: 159 PRs**
+**Total: 160 PRs**

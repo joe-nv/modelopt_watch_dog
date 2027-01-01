@@ -1,5 +1,34 @@
 [
   {
+    "date": "2027-01-01",
+    "commit": "26a8198a46860098f33570abd216d7238b0d643d",
+    "pr_number": 3961,
+    "author": "haoxiz-nvidia",
+    "title": "Fix ONNX Runtime on ARM64 and use ONNX Runtime 1.32 on Linux",
+    "tags": [
+      "docs",
+      "example",
+      "export",
+      "infra",
+      "onnx",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "commit": "ca2e5d8fbb0b7afc72f954e98595d4d33d93d16d",
+    "pr_number": 3633,
+    "author": "meenchen",
+    "title": "[4/4] mse/local_hessian: free the calibrators' copies of the weight block amaxes",
+    "tags": [
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "commit": "32fe5471cbb12c4d14e613a2935ef4d7db7aa438",
     "pr_number": 4000,
@@ -20,6 +49,82 @@
       "core",
       "infra",
       "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "1c6322d7b45d8a8781361b63578a89e21f911760",
+    "pr_number": 4010,
+    "author": "jai17",
+    "title": "Fix TensorRT parse of ONNX models over 2 GiB with empty initializers",
+    "tags": [
+      "infra",
+      "tests"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "5d2fa5585b2af3aedd034a884a01253c3c135fef",
+    "pr_number": 3864,
+    "author": "sychen52",
+    "title": "Save calibrated Hugging Face PTQ checkpoints before deployment export",
+    "tags": [
+      "example",
+      "export",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "f91ca52ad3c3d5343d62bbb6a2f5d9181cc0aefa",
+    "pr_number": 3632,
+    "author": "meenchen",
+    "title": "[3/4] local_hessian: sum the per-block Hessians over data-parallel ranks",
+    "tags": [
+      "core",
+      "infra",
+      "quantization",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "b03503f86f08f3ed6c7f27afaa1d4fcd33190f92",
+    "pr_number": 4019,
+    "author": "adamkbaranowski",
+    "title": "[SpecDec] Cache NIXL agents by sidecar host and port",
+    "tags": [
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "76819ba782b301510f6467326db33a1b14e2c003",
+    "pr_number": 4020,
+    "author": "adamkbaranowski",
+    "title": "[SpecDec] Require sidecar confirmation before using streamed hidden states",
+    "tags": [
+      "speculative_decoding",
+      "tests",
+      "torch"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "commit": "aaa472c1cc88b89fb2c155bb84b47a1bdb5b66b7",
+    "pr_number": 4021,
+    "author": "adamkbaranowski",
+    "title": "[SpecDec] Invalidate RDMA reads before overwriting a hidden-state slot",
+    "tags": [
+      "speculative_decoding",
       "tests",
       "torch"
     ]
